@@ -430,11 +430,11 @@ Qué se guarda:
 - No se guardan los programas decididos solo por votación sin SNIES verificado (se reevalúan en cada ejecución hasta que un override los fije) ni los de confianza BAJA.
 - Las entradas de SNIES ausentes de las fuentes se conservan sin cambios.
 
-**Copias de seguridad.** Antes de modificar el historial se crea `retroalimentacion_AAAAMMDD_HHMMSS.json.bak`; se conservan las últimas 10. Si `retroalimentacion.json` está ilegible, la ejecución no continúa ni lo sobrescribe.
+**Copias de seguridad.** Antes de modificar el historial se crea `retroalimentacion_AAAA-MM-DD_HH-MM-SS.json.bak`, donde `AAAA-MM-DD_HH-MM-SS` es la fecha y la hora local de creación (año-mes-día_hora-minuto-segundo, en formato de 24 horas); se conservan las últimas 10. Si `retroalimentacion.json` está ilegible, la ejecución no continúa ni lo sobrescribe.
 
 ### 6.4 `Logs/`
 
-`pipeline_AAAA-MM-DD_HH-MM-SS.log`: registro completo de la ejecución, con todos los niveles, sin color y con las trazas de los errores. Se conservan los últimos 10.
+`pipeline_AAAA-MM-DD_HH-MM-SS.log` (misma convención de fecha y hora que las copias de seguridad): registro completo de la ejecución, con todos los niveles, sin color y con las trazas de los errores. Se conservan los últimos 10.
 
 ---
 
@@ -544,7 +544,7 @@ La simulación no escribe `Salidas`, `Revision` ni la retroalimentación y puede
 Si `retroalimentacion.json` está corrupto o ilegible:
 
 1. Cerrar cualquier aplicación que lo use.
-2. Copiar la copia `.bak` más reciente de `Retroalimentacion/` y renombrarla a `retroalimentacion.json`.
+2. Copiar la copia `.bak` más reciente de `Retroalimentacion/` (la de fecha y hora mayores en su nombre) y renombrarla a `retroalimentacion.json`.
 3. Ejecutar de nuevo.
 
 ### 8.7 Actualizar una dependencia

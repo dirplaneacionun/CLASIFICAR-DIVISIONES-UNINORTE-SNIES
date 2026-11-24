@@ -347,7 +347,7 @@ def _respaldar_retroalimentacion(path, retro_dir, logger):
     """Copia el historial vigente a retro_dir/retroalimentacion_<fecha>.json.bak y conserva las últimas
     MAX_BACKUPS_RETRO copias. Un fallo se avisa pero no impide guardar."""
     base = os.path.splitext(RETROALIMENTACION_FILE)[0]
-    destino = os.path.join(retro_dir, f"{base}_{datetime.now():%Y%m%d_%H%M%S}.json.bak")
+    destino = os.path.join(retro_dir, f"{base}_{datetime.now():%Y-%m-%d_%H-%M-%S}.json.bak")
     try:
         shutil.copy2(path, destino)
     except OSError as e:

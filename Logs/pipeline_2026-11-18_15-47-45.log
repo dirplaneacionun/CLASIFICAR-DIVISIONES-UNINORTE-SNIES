@@ -1,9 +1,0 @@
-2026-11-18 15:47:45 [INFO] Iniciando pipeline (1 archivo(s)): Programas.xlsx
-2026-11-18 15:47:45 [DEBUG] Pesos: Capa 1 0.50 | Capa 2 0.25 | Capa 3 0.25 | UMBRAL_MEDIA 0.35
-2026-11-18 15:47:45 [DEBUG] Catalogo de divisiones: 9 divisiones + OTRO
-2026-11-18 15:47:45 [INFO] Validacion de referencias: OK
-2026-11-18 15:47:46 [INFO] Validacion de diccionarios: OK
-2026-11-18 15:47:46 [INFO] Diccionario: huella b5102168df22 (4,960 overrides, 6,526 reglas NBC, 56 NBC, 105 CINE, 241 keywords)
-2026-11-18 15:47:46 [ERROR] 1 archivo(s) abiertos en otra aplicacion (p. ej. Excel) o de solo lectura; no se podrian reemplazar al guardar:
-2026-11-18 15:47:46 [ERROR]   C:\Users\David\Desktop\CLASIFICAR-DIVISIONES-UNINORTE-SNIES\Salidas\Programas.xlsx
-2026-11-18 15:47:46 [ERROR] Cierrelos y vuelva a ejecutar. Abortando.

@@ -255,8 +255,10 @@ Con el volumen de datos actual (el archivo consolidado supera los 3,1 millones d
 |---|---|
 | `Salidas/` | Copia de cada archivo de entrada procesado, con las columnas originales intactas y dos columnas adicionales al final: `DIVISION_UNINORTE` y `PUNTAJE_TOTAL`. |
 | `Revision/` | Una lista `Revision <archivo>.xlsx` por archivo procesado, con los programas que requieren revisión. Se genera en cada ejecución; sin pendientes contiene solo los encabezados. |
-| `Retroalimentacion/` | `retroalimentacion.json` (historial de clasificaciones verificadas) y sus copias de seguridad `.bak`. |
+| `Retroalimentacion/` | `retroalimentacion.json` (historial de clasificaciones verificadas) y sus copias de seguridad `retroalimentacion_AAAA-MM-DD_HH-MM-SS.json.bak`. |
 | `Logs/` | Un archivo `pipeline_AAAA-MM-DD_HH-MM-SS.log` por ejecución, con el detalle completo. |
+
+En los nombres de las copias de seguridad y de los registros, `AAAA-MM-DD_HH-MM-SS` es la fecha y la hora local de creación (año-mes-día_hora-minuto-segundo, en formato de 24 horas). Los guiones reemplazan los dos puntos de la hora, que no son válidos en nombres de archivo de Windows.
 
 Los valores posibles de `DIVISION_UNINORTE` son las nueve divisiones del catálogo y `OTRO`:
 
@@ -330,7 +332,7 @@ Para evaluar el efecto de un cambio en `diccionarios.py` sin modificar resultado
 | `ProgramasUN.xlsx tiene ... fila(s) con division fuera del catalogo` | La referencia usa una división inexistente en el catálogo. | Corregir el valor en `ProgramasUN.xlsx` (responsable institucional). |
 | `ProgramasUN.xlsx tiene ... SNIES repetido(s) con divisiones distintas` | Un mismo SNIES aparece con dos divisiones. | Unificar la división en `ProgramasUN.xlsx`. |
 | `Errores en diccionarios` | Una regla o un override es inválido (división inexistente, clave repetida con valores distintos, contradicción entre variantes de un mismo nombre). | Corregir las entradas indicadas en el mensaje. |
-| `retroalimentacion.json esta corrupto o tiene un formato invalido` | El historial está ilegible. | Restaurar la copia `.bak` más reciente en `Retroalimentacion/`. |
+| `retroalimentacion.json esta corrupto o tiene un formato invalido` | El historial está ilegible. | Restaurar la copia `.bak` más reciente (la de fecha y hora mayores en su nombre) en `Retroalimentacion/`. |
 | `SNIES con divisiones distintas para un mismo nombre` | Inconsistencia entre archivos para un mismo SNIES y nombre. | Fijar la división del nombre con un override y volver a ejecutar. |
 | Programas por revisar | Programas con confianza BAJA. | Resolverlos según la [guía de uso](#11-guía-de-uso). |
 | La consola no muestra color | Salida redirigida, terminal sin soporte o `NO_COLOR` definida. | Comportamiento esperado; el archivo de registro nunca incluye color. |
