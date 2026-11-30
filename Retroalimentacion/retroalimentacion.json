@@ -1569,7 +1569,7 @@
           "ProgramasUN.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2015
+        "hasta": 2021
       }
     }
   },
@@ -1889,6 +1889,7 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
+          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -3233,7 +3234,7 @@
           "ProgramasUN.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -4386,7 +4387,7 @@
           "ProgramasUN.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -5172,7 +5173,7 @@
           "ProgramasUN.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -8434,7 +8435,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -16057,13 +16057,14 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
+          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
           "Programas.xlsx"
         ],
         "desde": 2018,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -27991,7 +27992,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -34416,7 +34417,7 @@
           "Programas.xlsx"
         ],
         "desde": 2016,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -36046,7 +36047,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -36854,7 +36854,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -48886,9 +48885,17 @@
     "origen": "HISTORICO",
     "detalle": null,
     "fecha": null,
-    "nombre": "tecnologia en interpretacion instrumental con enfasis en musica del caribe colombiano",
+    "nombre": "tecnologia en interpretacion instrumental para la musica del caribe colombiano",
     "nombres": {
       "tecnologia en interpretacion instrumental con enfasis en musica del caribe colombiano": {
+        "division": "HUMANIDADES, ARTES Y CIENCIAS SOCIALES",
+        "fuentes": [
+          "Programas.xlsx"
+        ],
+        "desde": null,
+        "hasta": null
+      },
+      "tecnologia en interpretacion instrumental para la musica del caribe colombiano": {
         "division": "HUMANIDADES, ARTES Y CIENCIAS SOCIALES",
         "fuentes": [
           "Programas.xlsx"
@@ -49149,7 +49156,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -54338,7 +54344,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -54682,7 +54687,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet"
@@ -54861,7 +54865,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -55254,7 +55258,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -55353,7 +55356,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -59025,7 +59028,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -59826,7 +59828,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -59853,7 +59854,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       },
       "licenciatura en educacion basica con enfasis en ciencias naturales y educacion ambient": {
         "division": "INSTITUTO DE EDUCACION",
@@ -60008,7 +60009,7 @@
           "Programas.xlsx"
         ],
         "desde": 2018,
-        "hasta": 2018
+        "hasta": 2021
       }
     }
   },
@@ -61437,7 +61438,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -61460,7 +61460,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -61687,7 +61686,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -62563,7 +62561,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -63276,13 +63273,14 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
+          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
           "Programas.xlsx"
         ],
         "desde": 2018,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -64064,7 +64062,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2016
+        "hasta": 2021
       }
     }
   },
@@ -64110,7 +64108,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2017
+        "hasta": 2021
       }
     }
   },
@@ -65647,7 +65645,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2014
+        "hasta": 2021
       }
     }
   },
@@ -66530,7 +66528,7 @@
           "Programas.xlsx"
         ],
         "desde": 2015,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -68706,7 +68704,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -69957,7 +69955,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -72017,7 +72015,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -75323,7 +75321,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -76580,7 +76577,7 @@
           "Programas.xlsx"
         ],
         "desde": 2015,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -77946,7 +77943,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2018
+        "hasta": 2021
       }
     }
   },
@@ -78572,7 +78569,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -82170,7 +82167,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -84149,7 +84146,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -86638,7 +86634,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -86954,7 +86949,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -91652,7 +91646,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -93628,7 +93621,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -94658,7 +94650,7 @@
           "Programas.xlsx"
         ],
         "desde": 2016,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -95115,7 +95107,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -104190,7 +104182,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       },
       "maestr¿a en qu¿mica ambiental": {
         "division": "CIENCIAS BASICAS",
@@ -106164,6 +106156,7 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
+          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -120033,7 +120026,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -120256,7 +120248,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -121037,7 +121029,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -124538,7 +124530,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -131316,7 +131307,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -132290,7 +132281,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2018
+        "hasta": 2021
       }
     }
   },
@@ -137678,7 +137669,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2018
+        "hasta": 2021
       }
     }
   },
@@ -141498,7 +141489,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       },
       "licenciatura en matematicas y f¿sica": {
         "division": "CIENCIAS BASICAS",
@@ -142061,7 +142052,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -143467,7 +143457,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -147952,7 +147941,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -149564,7 +149552,7 @@
           "Programas.xlsx"
         ],
         "desde": 2018,
-        "hasta": 2020
+        "hasta": 2021
       },
       "especializacion en gerencia de mercadeo": {
         "division": "ESCUELA DE NEGOCIOS",
@@ -150181,7 +150169,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -151031,7 +151019,7 @@
           "Programas.xlsx"
         ],
         "desde": 2018,
-        "hasta": 2020
+        "hasta": 2021
       },
       "especializacion en salud ocupacional": {
         "division": "CIENCIAS DE LA SALUD",
@@ -151459,7 +151447,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -153425,7 +153412,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -154094,7 +154081,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -157067,6 +157053,7 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
+          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -160076,13 +160063,14 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
+          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
           "Programas.xlsx"
         ],
         "desde": 2015,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -170365,7 +170353,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -170919,7 +170907,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2014
+        "hasta": 2021
       }
     }
   },
@@ -172477,7 +172465,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -173391,7 +173379,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -173460,7 +173448,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -179712,7 +179700,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -180605,7 +180593,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -181560,7 +181547,7 @@
           "Programas.xlsx"
         ],
         "desde": 2016,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -183796,7 +183783,7 @@
           "Programas.xlsx"
         ],
         "desde": 2016,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -184721,7 +184708,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -188421,7 +188407,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet"
@@ -190638,6 +190623,7 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
+          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -193719,7 +193705,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -193742,7 +193728,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -195394,7 +195380,7 @@
           "Programas.xlsx"
         ],
         "desde": 2016,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -197257,7 +197243,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -198559,7 +198545,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2017
+        "hasta": 2021
       }
     }
   },
@@ -198710,7 +198696,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -203205,7 +203191,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -203250,7 +203236,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -204421,7 +204407,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -205517,7 +205503,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -207730,7 +207716,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -208317,7 +208303,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -208874,7 +208859,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -209767,7 +209752,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -210030,13 +210015,14 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
+          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
           "Programas.xlsx"
         ],
         "desde": 2019,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -212778,7 +212764,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -213863,7 +213849,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -218265,7 +218250,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -221821,7 +221805,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2018
+        "hasta": 2021
       }
     }
   },
@@ -222343,7 +222327,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -224960,7 +224944,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2018
+        "hasta": 2021
       }
     }
   },
@@ -225293,7 +225277,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -225640,7 +225624,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2016
+        "hasta": 2021
       }
     }
   },
@@ -226202,7 +226186,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -233272,7 +233256,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -233726,7 +233710,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -234909,7 +234893,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -235086,7 +235070,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -235927,7 +235910,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -241848,7 +241830,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -242104,7 +242085,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -243605,7 +243585,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2017
+        "hasta": 2021
       }
     }
   },
@@ -244117,7 +244097,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -245626,7 +245605,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -247065,7 +247043,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -248829,7 +248807,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -251637,7 +251615,7 @@
           "Programas.xlsx"
         ],
         "desde": 2018,
-        "hasta": 2018
+        "hasta": 2021
       }
     }
   },
@@ -255091,7 +255069,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       },
       "especializacion en ciencias tributarias": {
         "division": "DERECHO, CIENCIA POLITICA Y RELACIONES INTERNACIONALES",
@@ -255459,7 +255437,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -255985,7 +255963,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2016
+        "hasta": 2021
       }
     }
   },
@@ -257309,7 +257287,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -257994,7 +257971,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -259076,7 +259053,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -259625,7 +259601,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -262062,7 +262037,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2017
+        "hasta": 2021
       }
     }
   },
@@ -266483,7 +266458,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -269590,7 +269565,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -269981,6 +269956,7 @@
         "division": "INGENIERIAS",
         "fuentes": [
           "Consolidado.parquet",
+          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Programas.xlsx"
         ],
@@ -270295,7 +270271,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -271130,7 +271106,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet"
@@ -271744,7 +271719,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -274230,7 +274205,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -274950,7 +274925,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -279443,7 +279418,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -281482,13 +281457,14 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
+          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2018
+        "hasta": 2021
       }
     }
   },
@@ -288458,7 +288434,7 @@
           "Programas.xlsx"
         ],
         "desde": 2016,
-        "hasta": 2020
+        "hasta": 2021
       },
       "especializacion en normas internacionales de contabilidad y de aseguramiento de inform": {
         "division": "ESCUELA DE NEGOCIOS",
@@ -290471,7 +290447,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       },
       "maestr¿a en educaci¿n matem¿tica": {
         "division": "INSTITUTO DE EDUCACION",
@@ -291282,7 +291258,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2017
+        "hasta": 2021
       }
     }
   },
@@ -295779,7 +295755,7 @@
           "Programas.xlsx"
         ],
         "desde": 2016,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -303720,7 +303696,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -304069,10 +304045,12 @@
       "ingenieria mecanica": {
         "division": "INGENIERIAS",
         "fuentes": [
+          "Consolidado.parquet",
+          "Estudiantes graduados.parquet",
           "Programas.xlsx"
         ],
-        "desde": null,
-        "hasta": null
+        "desde": 2021,
+        "hasta": 2021
       }
     }
   },
@@ -304228,7 +304206,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -304485,7 +304463,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2018
+        "hasta": 2021
       }
     }
   },
@@ -304508,7 +304486,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -304984,7 +304962,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -305261,7 +305239,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -307180,7 +307158,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2016
+        "hasta": 2021
       }
     }
   },
@@ -309357,7 +309335,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -309653,6 +309631,7 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
+          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -309795,7 +309774,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -311671,7 +311650,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -316181,7 +316160,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -318334,7 +318313,7 @@
           "Programas.xlsx"
         ],
         "desde": 2015,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -318489,7 +318468,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -318827,7 +318806,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -319009,7 +318988,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -319965,7 +319944,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2018
+        "hasta": 2021
       }
     }
   },
@@ -322827,7 +322806,7 @@
           "Programas.xlsx"
         ],
         "desde": 2015,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -325337,7 +325316,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -326130,7 +326109,7 @@
           "Programas.xlsx"
         ],
         "desde": 2015,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -326832,6 +326811,7 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
+          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -330169,7 +330149,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -331600,7 +331580,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -335241,13 +335221,14 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
+          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -340649,7 +340630,7 @@
           "Programas.xlsx"
         ],
         "desde": 2018,
-        "hasta": 2018
+        "hasta": 2021
       }
     }
   },
@@ -341590,7 +341571,7 @@
           "Programas.xlsx"
         ],
         "desde": 2015,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -346572,7 +346553,7 @@
           "Programas.xlsx"
         ],
         "desde": 2015,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -347810,7 +347791,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -348452,7 +348432,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -349618,7 +349597,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -350231,10 +350210,12 @@
       "especializacion en gestion de normas internacionales de informacion financiera": {
         "division": "ESCUELA DE NEGOCIOS",
         "fuentes": [
+          "Consolidado.parquet",
+          "Estudiantes graduados.parquet",
           "Programas.xlsx"
         ],
-        "desde": null,
-        "hasta": null
+        "desde": 2021,
+        "hasta": 2021
       }
     }
   },
@@ -351226,7 +351207,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -351697,7 +351677,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -352160,7 +352139,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -352390,7 +352369,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -352509,7 +352487,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -353319,7 +353296,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2017
+        "hasta": 2021
       }
     }
   },
@@ -353362,7 +353339,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -355513,7 +355490,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -355609,7 +355586,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -355842,7 +355818,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -359448,7 +359423,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -361523,7 +361497,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -363003,6 +362977,7 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
+          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -363342,7 +363317,7 @@
           "Programas.xlsx"
         ],
         "desde": 2016,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -363918,7 +363893,7 @@
           "Programas.xlsx"
         ],
         "desde": 2017,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -364291,7 +364266,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -365072,7 +365047,7 @@
           "Programas.xlsx"
         ],
         "desde": 2015,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -368291,7 +368266,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -371713,7 +371688,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -372847,7 +372822,7 @@
           "Programas.xlsx"
         ],
         "desde": 2015,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -374166,7 +374141,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2017
+        "hasta": 2021
       },
       "deporte y actividad fisica": {
         "division": "CIENCIAS DE LA SALUD",
@@ -376618,7 +376593,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -376674,7 +376649,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -377127,7 +377101,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -378882,7 +378856,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -387742,7 +387716,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -392549,7 +392523,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -392720,7 +392694,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -393941,7 +393914,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet"
@@ -396265,7 +396237,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -396530,7 +396501,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -398616,7 +398586,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -398885,7 +398854,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -398931,7 +398900,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -399869,7 +399838,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -402636,7 +402604,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -403676,7 +403644,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2017
+        "hasta": 2021
       }
     }
   },
@@ -407711,7 +407679,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -409187,7 +409154,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -410751,7 +410717,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -410813,7 +410779,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -411926,7 +411891,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -412559,7 +412524,7 @@
           "Programas.xlsx"
         ],
         "desde": 2015,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -412683,7 +412648,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -414180,6 +414144,7 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
+          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -415499,7 +415464,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -420144,7 +420109,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -423702,7 +423667,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -424193,7 +424158,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -424454,7 +424418,7 @@
           "Programas.xlsx"
         ],
         "desde": 2015,
-        "hasta": 2016
+        "hasta": 2021
       }
     }
   },
@@ -424910,7 +424874,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -426725,7 +426689,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -429303,7 +429267,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -430022,7 +429985,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -430458,7 +430420,7 @@
           "Programas.xlsx"
         ],
         "desde": 2016,
-        "hasta": 2018
+        "hasta": 2021
       }
     }
   },
@@ -431338,7 +431300,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -432807,7 +432769,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2016
+        "hasta": 2021
       }
     }
   },
@@ -433026,7 +432988,7 @@
           "Programas.xlsx"
         ],
         "desde": 2016,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -433973,7 +433935,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -436161,7 +436123,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2018
+        "hasta": 2021
       },
       "tecnologia en administracion de negocios internacionales": {
         "division": "ESCUELA DE NEGOCIOS",
@@ -437592,7 +437554,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -439078,7 +439039,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -440485,6 +440446,7 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
+          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -441529,10 +441491,12 @@
       "licenciatura en educacion basica primaria enfasis en ciencias sociales": {
         "division": "INSTITUTO DE EDUCACION",
         "fuentes": [
+          "Consolidado.parquet",
+          "Estudiantes graduados.parquet",
           "Programas.xlsx"
         ],
-        "desde": null,
-        "hasta": null
+        "desde": 2021,
+        "hasta": 2021
       }
     }
   },
@@ -442511,7 +442475,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -442762,7 +442725,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2015
+        "hasta": 2021
       }
     }
   },
@@ -442806,7 +442769,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -442844,7 +442807,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2018
+        "hasta": 2021
       }
     }
   },
@@ -444566,7 +444529,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
           "Programas.xlsx"
@@ -447743,7 +447705,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -448302,7 +448263,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -450501,7 +450462,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -451852,13 +451813,14 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
+          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
           "Programas.xlsx"
         ],
         "desde": 2019,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -455235,7 +455197,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2018
+        "hasta": 2021
       }
     }
   },
@@ -456249,7 +456211,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -457033,7 +456995,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -459096,7 +459058,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -463603,7 +463564,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -464972,7 +464933,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -466468,7 +466428,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -470035,7 +469994,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -470385,7 +470343,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -470757,7 +470714,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -470802,7 +470758,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -472871,7 +472826,7 @@
           "Programas.xlsx"
         ],
         "desde": 2016,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -474754,7 +474709,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -475373,7 +475328,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Programas.xlsx"
@@ -477869,7 +477823,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2018
+        "hasta": 2021
       }
     }
   },
@@ -478565,7 +478519,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -478865,7 +478818,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2016
+        "hasta": 2021
       }
     }
   },
@@ -479602,7 +479555,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -480291,7 +480244,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -484686,7 +484638,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet"
@@ -484996,7 +484947,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -485845,7 +485795,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -486035,13 +485985,14 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
+          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -487478,7 +487429,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -490329,7 +490279,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -491775,7 +491724,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -491919,7 +491867,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -493402,7 +493349,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2018
+        "hasta": 2021
       }
     }
   },
@@ -493581,7 +493528,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -496321,7 +496267,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -499069,6 +499015,7 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
+          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -500532,7 +500479,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -502104,7 +502051,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -502704,7 +502651,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -503102,10 +503048,12 @@
       "especializacion tecnologica en diseno de redes de gas": {
         "division": "INGENIERIAS",
         "fuentes": [
+          "Consolidado.parquet",
+          "Estudiantes graduados.parquet",
           "Programas.xlsx"
         ],
-        "desde": null,
-        "hasta": null
+        "desde": 2021,
+        "hasta": 2021
       }
     }
   },
@@ -504428,7 +504376,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -506828,7 +506776,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -508371,7 +508319,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -508641,7 +508589,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2018
+        "hasta": 2021
       }
     }
   },
@@ -508984,11 +508932,12 @@
         "division": "ESCUELA DE NEGOCIOS",
         "fuentes": [
           "Consolidado.parquet",
+          "Estudiantes graduados.parquet",
           "Estudiantes matriculados.parquet",
           "Programas.xlsx"
         ],
         "desde": 2018,
-        "hasta": 2018
+        "hasta": 2021
       }
     }
   },
@@ -510998,7 +510947,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -511575,7 +511524,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -513141,7 +513090,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -513347,7 +513296,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -513971,7 +513920,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -514229,7 +514177,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -514804,7 +514752,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -515402,7 +515350,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2018
+        "hasta": 2021
       }
     }
   },
@@ -515496,7 +515444,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2018
+        "hasta": 2021
       }
     }
   },
@@ -518672,10 +518620,11 @@
         "division": "INGENIERIAS",
         "fuentes": [
           "Consolidado.parquet",
+          "Estudiantes graduados.parquet",
           "Estudiantes matriculados.parquet",
           "Programas.xlsx"
         ],
-        "desde": 2022,
+        "desde": 2021,
         "hasta": 2024
       }
     }
@@ -527576,7 +527525,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -527621,7 +527570,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2017
+        "hasta": 2021
       }
     }
   },
@@ -527644,7 +527593,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -527862,7 +527811,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -527954,7 +527903,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -527973,7 +527922,7 @@
           "Programas.xlsx"
         ],
         "desde": 2020,
-        "hasta": 2020
+        "hasta": 2021
       },
       "tecnica profesional en administracion de empresas": {
         "division": "ESCUELA DE NEGOCIOS",
@@ -528079,7 +528028,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -528102,7 +528051,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -528170,7 +528119,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -528346,7 +528295,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -528369,7 +528318,7 @@
           "Programas.xlsx"
         ],
         "desde": 2015,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -528485,10 +528434,12 @@
       "tecnologia en electromecanica": {
         "division": "INGENIERIAS",
         "fuentes": [
+          "Consolidado.parquet",
+          "Estudiantes graduados.parquet",
           "Programas.xlsx"
         ],
-        "desde": null,
-        "hasta": null
+        "desde": 2021,
+        "hasta": 2021
       }
     }
   },
@@ -528511,7 +528462,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -528775,7 +528726,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -528815,7 +528766,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -528861,7 +528812,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -528901,7 +528852,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -528924,7 +528875,7 @@
           "Programas.xlsx"
         ],
         "desde": 2016,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -528969,7 +528920,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -528992,7 +528943,7 @@
           "Programas.xlsx"
         ],
         "desde": 2016,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -529015,7 +528966,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -529078,7 +529029,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -529186,7 +529137,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -529209,7 +529160,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -529249,7 +529200,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -529543,7 +529494,7 @@
           "Programas.xlsx"
         ],
         "desde": 2015,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -529650,7 +529601,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -529710,7 +529661,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -529796,7 +529747,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -529921,13 +529872,14 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
+          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
           "Programas.xlsx"
         ],
         "desde": 2020,
-        "hasta": 2020
+        "hasta": 2021
       },
       "especializacion en innovacion educativa con tic": {
         "division": "INSTITUTO DE EDUCACION",
@@ -531837,7 +531789,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -532318,7 +532270,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -532777,7 +532728,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2018
+        "hasta": 2021
       }
     }
   },
@@ -534403,7 +534354,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -536821,7 +536771,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -537535,7 +537485,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2018
+        "hasta": 2021
       }
     }
   },
@@ -543927,7 +543877,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2017
+        "hasta": 2021
       }
     }
   },
@@ -544185,7 +544135,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -548328,7 +548278,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -548509,7 +548459,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -551397,6 +551347,7 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
+          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -552362,7 +552313,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2017
+        "hasta": 2021
       }
     }
   },
@@ -552575,7 +552526,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -558532,7 +558482,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -558884,7 +558834,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -559895,10 +559845,12 @@
       "tecnica profesional en procesos agroindustriales": {
         "division": "INGENIERIAS",
         "fuentes": [
+          "Consolidado.parquet",
+          "Estudiantes graduados.parquet",
           "Programas.xlsx"
         ],
-        "desde": null,
-        "hasta": null
+        "desde": 2021,
+        "hasta": 2021
       }
     }
   },
@@ -561768,7 +561720,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -567521,7 +567473,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2016
+        "hasta": 2021
       }
     }
   },
@@ -568622,7 +568574,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -569685,7 +569637,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -570095,7 +570047,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -570135,7 +570087,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -570192,7 +570144,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -570255,7 +570207,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -570278,7 +570230,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -570664,7 +570616,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -570777,7 +570729,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -572863,7 +572815,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -573451,7 +573403,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -576551,6 +576503,7 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
+          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -576898,7 +576851,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -576961,7 +576914,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -577149,7 +577102,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2018
+        "hasta": 2021
       }
     }
   },
@@ -577195,7 +577148,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -577287,7 +577240,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -577442,7 +577395,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -577763,7 +577715,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -578908,7 +578860,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -580260,7 +580212,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -583087,7 +583039,7 @@
           "Programas.xlsx"
         ],
         "desde": 2018,
-        "hasta": 2019
+        "hasta": 2021
       },
       "t¿cnico profesional en procesos administrativos": {
         "division": "ESCUELA DE NEGOCIOS",
@@ -583606,7 +583558,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -585810,7 +585762,7 @@
           "Estudiantes matriculados.parquet",
           "Programas.xlsx"
         ],
-        "desde": 2022,
+        "desde": 2021,
         "hasta": 2023
       }
     }
@@ -586493,6 +586445,7 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
+          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -586953,7 +586906,7 @@
           "Estudiantes matriculados.parquet",
           "Programas.xlsx"
         ],
-        "desde": 2022,
+        "desde": 2021,
         "hasta": 2025
       }
     }
@@ -590581,7 +590534,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -590672,7 +590624,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -592939,12 +592891,13 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
+          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
           "Programas.xlsx"
         ],
-        "desde": 2022,
+        "desde": 2021,
         "hasta": 2023
       }
     }
@@ -593805,7 +593758,7 @@
           "Estudiantes matriculados.parquet",
           "Programas.xlsx"
         ],
-        "desde": 2022,
+        "desde": 2021,
         "hasta": 2025
       }
     }
@@ -594741,7 +594694,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -596837,7 +596790,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -600103,7 +600056,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -600271,7 +600223,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -600426,7 +600378,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -600730,7 +600682,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -600770,7 +600722,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -602079,7 +602031,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -606956,7 +606908,7 @@
           "Programas.xlsx"
         ],
         "desde": 2018,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -607082,7 +607034,7 @@
           "Programas.xlsx"
         ],
         "desde": 2018,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -607151,7 +607103,7 @@
           "Programas.xlsx"
         ],
         "desde": 2018,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -607519,7 +607471,7 @@
           "Programas.xlsx"
         ],
         "desde": 2018,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -607542,7 +607494,7 @@
           "Programas.xlsx"
         ],
         "desde": 2018,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -607607,7 +607559,7 @@
           "Programas.xlsx"
         ],
         "desde": 2018,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -608100,7 +608052,7 @@
           "Programas.xlsx"
         ],
         "desde": 2018,
-        "hasta": 2020
+        "hasta": 2021
       },
       "especializacion tecnologica en diagnostico y analisis organizacional para unidades pro": {
         "division": "ESCUELA DE NEGOCIOS",
@@ -608169,7 +608121,7 @@
           "Programas.xlsx"
         ],
         "desde": 2018,
-        "hasta": 2019
+        "hasta": 2021
       },
       "especializacion tecnologica en diagnostico y analisis organizacional para unidades produ": {
         "division": "ESCUELA DE NEGOCIOS",
@@ -608540,7 +608492,7 @@
           "Programas.xlsx"
         ],
         "desde": 2018,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -608804,7 +608756,7 @@
           "Programas.xlsx"
         ],
         "desde": 2018,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -608844,7 +608796,7 @@
           "Programas.xlsx"
         ],
         "desde": 2018,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -608959,7 +608911,7 @@
           "Programas.xlsx"
         ],
         "desde": 2018,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -609270,7 +609222,7 @@
           "Programas.xlsx"
         ],
         "desde": 2018,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -609316,7 +609268,7 @@
           "Programas.xlsx"
         ],
         "desde": 2018,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -609385,7 +609337,7 @@
           "Programas.xlsx"
         ],
         "desde": 2019,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -609408,7 +609360,7 @@
           "Programas.xlsx"
         ],
         "desde": 2018,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -609535,7 +609487,7 @@
           "Programas.xlsx"
         ],
         "desde": 2018,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -609615,7 +609567,7 @@
           "Programas.xlsx"
         ],
         "desde": 2018,
-        "hasta": 2020
+        "hasta": 2021
       },
       "especializacion tecnologica en gestion de talento humano por competencias metodologi": {
         "division": "ESCUELA DE NEGOCIOS",
@@ -609743,7 +609695,7 @@
           "Programas.xlsx"
         ],
         "desde": 2018,
-        "hasta": 2020
+        "hasta": 2021
       },
       "especializacion tecnologica en gestion de talento humano por competencias metodologi": {
         "division": "ESCUELA DE NEGOCIOS",
@@ -609935,7 +609887,7 @@
           "Programas.xlsx"
         ],
         "desde": 2018,
-        "hasta": 2020
+        "hasta": 2021
       },
       "especializacion tecnologica en gestion de talento humano por competencias metodologi": {
         "division": "ESCUELA DE NEGOCIOS",
@@ -609990,7 +609942,7 @@
           "Programas.xlsx"
         ],
         "desde": 2018,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -610315,7 +610267,7 @@
           "Programas.xlsx"
         ],
         "desde": 2018,
-        "hasta": 2020
+        "hasta": 2021
       },
       "especializacion tecnologica en gestion en laboratorios de ensayo y calibracion norma": {
         "division": "INGENIERIAS",
@@ -610438,7 +610390,7 @@
           "Programas.xlsx"
         ],
         "desde": 2018,
-        "hasta": 2020
+        "hasta": 2021
       },
       "especializacion tecnologica en gestion en laboratorios de ensayo y calibracion norma": {
         "division": "INGENIERIAS",
@@ -610534,7 +610486,7 @@
           "Programas.xlsx"
         ],
         "desde": 2018,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -610620,7 +610572,7 @@
           "Programas.xlsx"
         ],
         "desde": 2018,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -610726,7 +610678,7 @@
           "Programas.xlsx"
         ],
         "desde": 2018,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -610749,7 +610701,7 @@
           "Programas.xlsx"
         ],
         "desde": 2018,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -610993,7 +610945,7 @@
           "Programas.xlsx"
         ],
         "desde": 2018,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -611304,7 +611256,7 @@
           "Programas.xlsx"
         ],
         "desde": 2018,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -611327,7 +611279,7 @@
           "Programas.xlsx"
         ],
         "desde": 2019,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -611373,7 +611325,7 @@
           "Programas.xlsx"
         ],
         "desde": 2018,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -611396,7 +611348,7 @@
           "Programas.xlsx"
         ],
         "desde": 2018,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -611796,7 +611748,7 @@
           "Programas.xlsx"
         ],
         "desde": 2018,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -612040,7 +611992,7 @@
           "Programas.xlsx"
         ],
         "desde": 2018,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -612086,7 +612038,7 @@
           "Programas.xlsx"
         ],
         "desde": 2018,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -612109,7 +612061,7 @@
           "Programas.xlsx"
         ],
         "desde": 2018,
-        "hasta": 2020
+        "hasta": 2021
       },
       "especializaci¿n tecnol¿gica en mercadeo estrat¿gico para el sistema moda": {
         "division": "ESCUELA DE NEGOCIOS",
@@ -612638,7 +612590,7 @@
           "Programas.xlsx"
         ],
         "desde": 2018,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -613102,7 +613054,7 @@
           "Programas.xlsx"
         ],
         "desde": 2018,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -613297,7 +613249,7 @@
           "Programas.xlsx"
         ],
         "desde": 2018,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -613952,7 +613904,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -613975,7 +613926,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -614021,7 +613971,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -614911,7 +614860,7 @@
           "Programas.xlsx"
         ],
         "desde": 2018,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -617071,7 +617020,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet"
@@ -628686,7 +628634,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -631779,7 +631726,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -635039,7 +634986,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -637171,7 +637118,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -638808,6 +638755,7 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
+          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -643242,7 +643190,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -648862,7 +648809,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -649551,7 +649498,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -649766,7 +649713,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -650530,13 +650477,14 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
+          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
           "Programas.xlsx"
         ],
         "desde": 2016,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -650874,7 +650822,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -656637,7 +656585,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -659355,7 +659302,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -659632,7 +659578,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -659655,7 +659600,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -659678,7 +659622,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -660311,7 +660254,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -660609,7 +660551,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -660632,7 +660573,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -669923,7 +669863,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -671661,7 +671601,7 @@
           "Programas.xlsx"
         ],
         "desde": 2017,
-        "hasta": 2019
+        "hasta": 2021
       }
     }
   },
@@ -674540,7 +674480,6 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
-          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Estudiantes matriculados en primer curso.parquet",
           "Estudiantes matriculados.parquet",
@@ -676073,6 +676012,7 @@
         "fuentes": [
           "Consolidado.parquet",
           "Estudiantes admitidos.parquet",
+          "Estudiantes graduados.parquet",
           "Estudiantes inscritos.parquet",
           "Programas.xlsx"
         ],
@@ -676449,7 +676389,7 @@
           "Programas.xlsx"
         ],
         "desde": 2019,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -676472,7 +676412,7 @@
           "Programas.xlsx"
         ],
         "desde": 2019,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -676629,7 +676569,7 @@
           "Programas.xlsx"
         ],
         "desde": 2019,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -677093,7 +677033,7 @@
           "Programas.xlsx"
         ],
         "desde": 2014,
-        "hasta": 2020
+        "hasta": 2021
       }
     }
   },
@@ -680869,15 +680809,236 @@
       }
     }
   },
+  "119960": {
+    "division": "INGENIERIAS",
+    "origen": "OVERRIDE",
+    "detalle": "ingenieria agroindustrial",
+    "fecha": "2026-11-27",
+    "nombre": "ingenieria agroindustrial",
+    "nombres": {
+      "ingenieria agroindustrial": {
+        "division": "INGENIERIAS",
+        "fuentes": [
+          "Programas.xlsx"
+        ],
+        "desde": null,
+        "hasta": null
+      }
+    }
+  },
+  "119951": {
+    "division": "INGENIERIAS",
+    "origen": "OVERRIDE",
+    "detalle": "tecnica profesional en produccion agroindustrial",
+    "fecha": "2026-11-27",
+    "nombre": "tecnica profesional en produccion agroindustrial",
+    "nombres": {
+      "tecnica profesional en produccion agroindustrial": {
+        "division": "INGENIERIAS",
+        "fuentes": [
+          "Programas.xlsx"
+        ],
+        "desde": null,
+        "hasta": null
+      }
+    }
+  },
+  "119952": {
+    "division": "INGENIERIAS",
+    "origen": "OVERRIDE",
+    "detalle": "tecnologia en gestion agroindustrial",
+    "fecha": "2026-11-27",
+    "nombre": "tecnologia en gestion agroindustrial",
+    "nombres": {
+      "tecnologia en gestion agroindustrial": {
+        "division": "INGENIERIAS",
+        "fuentes": [
+          "Programas.xlsx"
+        ],
+        "desde": null,
+        "hasta": null
+      }
+    }
+  },
+  "119924": {
+    "division": "INGENIERIAS",
+    "origen": "OVERRIDE",
+    "detalle": "maestria en inteligencia analitica para la toma de decisiones",
+    "fecha": "2026-11-27",
+    "nombre": "maestria en inteligencia analitica para la toma de decisiones",
+    "nombres": {
+      "maestria en inteligencia analitica para la toma de decisiones": {
+        "division": "INGENIERIAS",
+        "fuentes": [
+          "Programas.xlsx"
+        ],
+        "desde": null,
+        "hasta": null
+      }
+    }
+  },
+  "119929": {
+    "division": "CIENCIAS BASICAS",
+    "origen": "OVERRIDE",
+    "detalle": "ingenieria en ciencia de datos",
+    "fecha": "2026-11-27",
+    "nombre": "ingenieria en ciencia de datos",
+    "nombres": {
+      "ingenieria en ciencia de datos": {
+        "division": "CIENCIAS BASICAS",
+        "fuentes": [
+          "Programas.xlsx"
+        ],
+        "desde": null,
+        "hasta": null
+      }
+    }
+  },
+  "119928": {
+    "division": "CIENCIAS BASICAS",
+    "origen": "OVERRIDE",
+    "detalle": "ingenieria en ciencia de datos",
+    "fecha": "2026-11-27",
+    "nombre": "ingenieria en ciencia de datos",
+    "nombres": {
+      "ingenieria en ciencia de datos": {
+        "division": "CIENCIAS BASICAS",
+        "fuentes": [
+          "Programas.xlsx"
+        ],
+        "desde": null,
+        "hasta": null
+      }
+    }
+  },
+  "119937": {
+    "division": "INGENIERIAS",
+    "origen": "OVERRIDE",
+    "detalle": "especializacion en inteligencia de negocios",
+    "fecha": "2026-11-27",
+    "nombre": "especializacion en inteligencia de negocios",
+    "nombres": {
+      "especializacion en inteligencia de negocios": {
+        "division": "INGENIERIAS",
+        "fuentes": [
+          "Programas.xlsx"
+        ],
+        "desde": null,
+        "hasta": null
+      }
+    }
+  },
+  "119938": {
+    "division": "INGENIERIAS",
+    "origen": "OVERRIDE",
+    "detalle": "especializacion en inteligencia de negocios",
+    "fecha": "2026-11-27",
+    "nombre": "especializacion en inteligencia de negocios",
+    "nombres": {
+      "especializacion en inteligencia de negocios": {
+        "division": "INGENIERIAS",
+        "fuentes": [
+          "Programas.xlsx"
+        ],
+        "desde": null,
+        "hasta": null
+      }
+    }
+  },
+  "119931": {
+    "division": "CIENCIAS BASICAS",
+    "origen": "OVERRIDE",
+    "detalle": "ingenieria en ciencia de datos",
+    "fecha": "2026-11-27",
+    "nombre": "ingenieria en ciencia de datos",
+    "nombres": {
+      "ingenieria en ciencia de datos": {
+        "division": "CIENCIAS BASICAS",
+        "fuentes": [
+          "Programas.xlsx"
+        ],
+        "desde": null,
+        "hasta": null
+      }
+    }
+  },
+  "119930": {
+    "division": "CIENCIAS BASICAS",
+    "origen": "OVERRIDE",
+    "detalle": "ingenieria en ciencia de datos",
+    "fecha": "2026-11-27",
+    "nombre": "ingenieria en ciencia de datos",
+    "nombres": {
+      "ingenieria en ciencia de datos": {
+        "division": "CIENCIAS BASICAS",
+        "fuentes": [
+          "Programas.xlsx"
+        ],
+        "desde": null,
+        "hasta": null
+      }
+    }
+  },
+  "119943": {
+    "division": "ESCUELA DE NEGOCIOS",
+    "origen": "OVERRIDE",
+    "detalle": "especializacion en compliance",
+    "fecha": "2026-11-27",
+    "nombre": "especializacion en compliance",
+    "nombres": {
+      "especializacion en compliance": {
+        "division": "ESCUELA DE NEGOCIOS",
+        "fuentes": [
+          "Programas.xlsx"
+        ],
+        "desde": null,
+        "hasta": null
+      }
+    }
+  },
+  "119956": {
+    "division": "CIENCIAS DE LA SALUD",
+    "origen": "OVERRIDE",
+    "detalle": "tecnico profesional en preparacion fisica deportiva",
+    "fecha": "2026-11-27",
+    "nombre": "tecnico profesional en preparacion fisica deportiva",
+    "nombres": {
+      "tecnico profesional en preparacion fisica deportiva": {
+        "division": "CIENCIAS DE LA SALUD",
+        "fuentes": [
+          "Programas.xlsx"
+        ],
+        "desde": null,
+        "hasta": null
+      }
+    }
+  },
+  "119955": {
+    "division": "CIENCIAS DE LA SALUD",
+    "origen": "OVERRIDE",
+    "detalle": "tecnico profesional en preparacion fisica deportiva",
+    "fecha": "2026-11-27",
+    "nombre": "tecnico profesional en preparacion fisica deportiva",
+    "nombres": {
+      "tecnico profesional en preparacion fisica deportiva": {
+        "division": "CIENCIAS DE LA SALUD",
+        "fuentes": [
+          "Programas.xlsx"
+        ],
+        "desde": null,
+        "hasta": null
+      }
+    }
+  },
   "_meta": {
-    "count": 32220,
+    "count": 32233,
     "formato": 4,
     "registro_nombres": true,
     "origenes": {
       "PROGRAMAS_UN": 358,
-      "OVERRIDE": 12814,
+      "OVERRIDE": 12827,
       "HISTORICO": 19048
     },
-    "diccionario": "df1925df87e1"
+    "diccionario": "920ef923165e"
   }
 }

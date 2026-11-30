@@ -1,0 +1,472 @@
+2026-11-27 11:14:24 [INFO] Iniciando pipeline (7 archivo(s)): Programas.xlsx, Consolidado.parquet, Estudiantes inscritos.parquet, Estudiantes admitidos.parquet, Estudiantes matriculados.parquet, Estudiantes matriculados en primer curso.parquet, Estudiantes graduados.parquet
+2026-11-27 11:14:24 [DEBUG] Pesos: Capa 1 0.50 | Capa 2 0.25 | Capa 3 0.25 | UMBRAL_MEDIA 0.35
+2026-11-27 11:14:24 [DEBUG] Catalogo de divisiones: 9 divisiones + OTRO
+2026-11-27 11:14:25 [INFO] Validacion de referencias: OK
+2026-11-27 11:14:25 [INFO] Validacion de diccionarios: OK
+2026-11-27 11:14:25 [INFO] Diccionario: huella df1925df87e1 (4,965 overrides, 6,526 reglas NBC, 56 NBC, 105 CINE, 241 keywords)
+2026-11-27 11:14:26 [DEBUG] ProgramasUN.xlsx cargado: 358 programas
+2026-11-27 11:14:26 [DEBUG] Diccionario SNIES->Division: 358 entradas
+2026-11-27 11:14:26 [DEBUG] Nombre map inicial: 259 nombres desde ProgramasUN.xlsx + 4921 desde NOMBRE_DIVISION_OVERRIDE
+2026-11-27 11:14:27 [INFO] Retroalimentacion: 32,220 entradas previas
+2026-11-27 11:14:27 [DEBUG] SNIES map total tras retroalimentacion: 32,220 entradas
+
+────────────────────────────────────────────────────────────
+2026-11-27 11:14:27 [INFO] [1/7] Procesando: Programas.xlsx
+2026-11-27 11:14:27 [INFO]   Cargando Excel...
+2026-11-27 11:14:37 [INFO]   Cargado: 32,285 filas
+2026-11-27 11:14:37 [DEBUG]   Capa 2 para programas sin SNIES conocido: +6,972 nombres verificados
+2026-11-27 11:14:37 [DEBUG]   Pre-normalizando columnas...
+2026-11-27 11:14:38 [DEBUG]   Pre-normalizacion completada en 0.3s
+2026-11-27 11:14:38 [DEBUG]   32,285 registros -> 32,285 combinaciones unicas (100.0%). Clasificando...
+2026-11-27 11:15:02 [DEBUG]   Clasificacion completada: 32,285 registros en 24.4s
+2026-11-27 11:15:02 [DEBUG]   Refinamiento: 29 BAJA, 168 MEDIA
+2026-11-27 11:15:02 [DEBUG]     Consenso: 288 grupos con dominancia >= 90%
+2026-11-27 11:15:02 [DEBUG]     Keywords profundo: 17 registros a evaluar
+2026-11-27 11:15:03 [DEBUG]     Keywords: substring completado (241 keywords)
+2026-11-27 11:15:03 [DEBUG]     Prefijos: 3 registros sin match por substring (3 nombres distintos)
+2026-11-27 11:15:03 [DEBUG]     Capa 3 sin SNIES conocido: 29 registros BAJA (6 cambian de division)
+2026-11-27 11:15:03 [INFO]   Refinamiento completado: 26 mejorados (12 consenso, 14 keywords; BAJA: 29 -> 3, MEDIA: 168 -> 182)
+2026-11-27 11:15:03 [INFO]   Override por nombre: 12,780 registros coinciden (3,736 de 4,965 nombres; 240 por nombre con caracteres danados, truncado o con otro orden de palabras equivalente a un override); 0 cambian de division
+2026-11-27 11:15:03 [DEBUG]   Division fija por SNIES (ProgramasUN.xlsx): 358 registros (358 SNIES); 0 cambian de division
+2026-11-27 11:15:03 [INFO]   Referencias dudosas en la retroalimentacion (renombrados u overrides eliminados): 1; 0 toman otra division (nombre nuevo clasificado o registrado), 0 a revision
+2026-11-27 11:15:04 [INFO]   La clasificacion final cambia la division guardada de 10 SNIES: se reclasifica con ella para que el resultado quede definitivo
+2026-11-27 11:15:44 [INFO]   Reclasificacion completada en 40.5s
+2026-11-27 11:15:44 [INFO]   Resumen: 32,285 registros
+2026-11-27 11:15:44 [INFO]   Origen de la division:
+2026-11-27 11:15:44 [INFO]     Fija por ProgramasUN                                               358  (  1.1%)
+2026-11-27 11:15:44 [INFO]     Fija por Programas.xlsx (mismo SNIES)                                0  (  0.0%)
+2026-11-27 11:15:44 [INFO]     Override por nombre                                             12,700  ( 39.3%)
+2026-11-27 11:15:44 [INFO]     Votacion con SNIES conocido (retroalimentacion)                 19,041  ( 59.0%)  [ALTA 19,040, MEDIA 1, BAJA 0]
+2026-11-27 11:15:44 [INFO]     Votacion sin SNIES conocido (nombre + NBC/CINE)                    186  (  0.6%)  [ALTA 12, MEDIA 171, BAJA 3]
+2026-11-27 11:15:44 [INFO]     Nombre registrado en la retroalimentacion (division fija)            0  (  0.0%)
+2026-11-27 11:15:44 [INFO]     Nombre nuevo de un SNIES registrado (votacion sin Capa 1)            0  (  0.0%)
+2026-11-27 11:15:44 [INFO]   Requieren revision                                                     3  (  0.0%)
+2026-11-27 11:15:44 [DEBUG]   Alertas inconsistencia: 1
+2026-11-27 11:15:44 [INFO] Distribucion por division:
+2026-11-27 11:15:44 [INFO]   INGENIERIAS                                                8,057 ( 25.0%)
+2026-11-27 11:15:44 [INFO]   ESCUELA DE NEGOCIOS                                        7,878 ( 24.4%)
+2026-11-27 11:15:44 [INFO]   CIENCIAS DE LA SALUD                                       3,563 ( 11.0%)
+2026-11-27 11:15:44 [INFO]   HUMANIDADES, ARTES Y CIENCIAS SOCIALES                     3,180 (  9.8%)
+2026-11-27 11:15:44 [INFO]   DERECHO, CIENCIA POLITICA Y RELACIONES INTERNACIONALES     3,151 (  9.8%)
+2026-11-27 11:15:44 [INFO]   INSTITUTO DE EDUCACION                                     2,777 (  8.6%)
+2026-11-27 11:15:44 [INFO]   CIENCIAS BASICAS                                           1,187 (  3.7%)
+2026-11-27 11:15:44 [INFO]   ESCUELA DE ARQUITECTURA, URBANISMO Y DISEÑO                1,174 (  3.6%)
+2026-11-27 11:15:44 [INFO]   OTRO                                                         873 (  2.7%)
+2026-11-27 11:15:44 [INFO]   INSTITUTO DE IDIOMAS                                         445 (  1.4%)
+2026-11-27 11:16:08 [INFO]   La fuente cambio (32,245 filas en la salida anterior, 32,285 ahora): se compara por (SNIES, nombre)
+2026-11-27 11:16:09 [INFO]   Sin cambios de division en los 32,244 pares (SNIES, nombre) comunes con la salida anterior; 41 pares nuevos, 1 que ya no estan
+2026-11-27 11:16:09 [INFO]   Guardando Excel (32,285 filas, puede tardar)...
+2026-11-27 11:17:44 [INFO]   Integridad verificada: valores y tipos originales intactos (37.2s)
+2026-11-27 11:17:44 [INFO] Guardado con formato: C:\Users\David\Desktop\CLASIFICAR-DIVISIONES-UNINORTE-SNIES\Salidas\Programas.xlsx
+2026-11-27 11:17:44 [INFO]   Revision: 3 programas (3 registros) -> C:\Users\David\Desktop\CLASIFICAR-DIVISIONES-UNINORTE-SNIES\Revision\Revision Programas.xlsx
+2026-11-27 11:17:44 [DEBUG] Procesado en 197.2s
+2026-11-27 11:17:44 [INFO] ✔ Programas.xlsx: 32,285 registros · 3 programas por revisar · sin cambios · integridad verificada · 3m17s
+2026-11-27 11:17:45 [DEBUG]   SNIES map enriquecido con Programas.xlsx: +193 nuevos (183 solo por votacion), 0 actualizados por su clasificacion final (total: 32,413)
+2026-11-27 11:17:45 [DEBUG]   Nombre map enriquecido: +7040 nombres (total: 12220 nombres)
+2026-11-27 11:17:50 [DEBUG]   SNIES solo en parquets con division por override: 124
+2026-11-27 11:17:50 [INFO]   Nombres de los parquets: 279 registrados (division fija); 0 nuevos de SNIES registrados (0 con otra division, 0 a revision)
+
+────────────────────────────────────────────────────────────
+2026-11-27 11:17:50 [INFO] [2/7] Procesando: Consolidado.parquet
+2026-11-27 11:17:50 [INFO]   3,090,345 filas: procesando en 7 lotes de 500,000
+2026-11-27 11:17:51 [DEBUG]   Pre-normalizando columnas...
+2026-11-27 11:17:53 [DEBUG]   Pre-normalizacion completada en 2.8s
+2026-11-27 11:17:54 [DEBUG]   500,000 registros -> 32,868 combinaciones unicas (6.6%). Clasificando...
+2026-11-27 11:18:04 [DEBUG]   Clasificacion completada: 500,000 registros en 13.5s
+2026-11-27 11:18:04 [DEBUG]   Pre-normalizando columnas...
+2026-11-27 11:18:07 [DEBUG]   Pre-normalizacion completada en 3.1s
+2026-11-27 11:18:08 [DEBUG]   500,000 registros -> 32,776 combinaciones unicas (6.6%). Clasificando...
+2026-11-27 11:18:11 [DEBUG]   Clasificacion completada: 500,000 registros en 6.5s (cache: 29,536 reutilizados)
+2026-11-27 11:18:11 [DEBUG]   Pre-normalizando columnas...
+2026-11-27 11:18:14 [DEBUG]   Pre-normalizacion completada en 2.9s
+2026-11-27 11:18:14 [DEBUG]   500,000 registros -> 33,045 combinaciones unicas (6.6%). Clasificando...
+2026-11-27 11:18:16 [DEBUG]   Clasificacion completada: 500,000 registros en 5.2s (cache: 32,525 reutilizados)
+2026-11-27 11:18:16 [DEBUG]   Pre-normalizando columnas...
+2026-11-27 11:18:19 [DEBUG]   Pre-normalizacion completada en 2.7s
+2026-11-27 11:18:20 [DEBUG]   500,000 registros -> 30,989 combinaciones unicas (6.2%). Clasificando...
+2026-11-27 11:18:22 [DEBUG]   Clasificacion completada: 500,000 registros en 5.7s (cache: 29,954 reutilizados)
+2026-11-27 11:18:22 [DEBUG]   Pre-normalizando columnas...
+2026-11-27 11:18:25 [DEBUG]   Pre-normalizacion completada en 3.0s
+2026-11-27 11:18:26 [DEBUG]   500,000 registros -> 28,387 combinaciones unicas (5.7%). Clasificando...
+2026-11-27 11:18:29 [DEBUG]   Clasificacion completada: 500,000 registros en 6.4s (cache: 26,560 reutilizados)
+2026-11-27 11:18:29 [DEBUG]   Pre-normalizando columnas...
+2026-11-27 11:18:32 [DEBUG]   Pre-normalizacion completada en 2.9s
+2026-11-27 11:18:33 [DEBUG]   500,000 registros -> 31,291 combinaciones unicas (6.3%). Clasificando...
+2026-11-27 11:18:35 [DEBUG]   Clasificacion completada: 500,000 registros en 6.1s (cache: 29,677 reutilizados)
+2026-11-27 11:18:35 [DEBUG]   Pre-normalizando columnas...
+2026-11-27 11:18:36 [DEBUG]   Pre-normalizacion completada en 0.6s
+2026-11-27 11:18:36 [DEBUG]   90,345 registros -> 14,190 combinaciones unicas (15.7%). Clasificando...
+2026-11-27 11:18:36 [DEBUG]   Clasificacion completada: 90,345 registros en 1.2s (cache: 14,138 reutilizados)
+2026-11-27 11:18:37 [DEBUG]   Cache de clasificacion: 41,156 combinaciones (+41,156 de este archivo)
+2026-11-27 11:18:37 [DEBUG]   Refinamiento: 2,095 BAJA, 149 MEDIA
+2026-11-27 11:18:42 [DEBUG]     Consenso: 712 grupos con dominancia >= 90%
+2026-11-27 11:18:45 [DEBUG]     Keywords profundo: 2,013 registros a evaluar
+2026-11-27 11:18:45 [DEBUG]     Keywords: substring completado (241 keywords)
+2026-11-27 11:18:45 [DEBUG]     Prefijos: 106 registros sin match por substring (3 nombres distintos)
+2026-11-27 11:18:45 [INFO]   Refinamiento completado: 95 mejorados (82 consenso, 13 keywords; BAJA: 2,095 -> 2,000, MEDIA: 149 -> 162)
+2026-11-27 11:18:50 [INFO]   Override por nombre: 1,350,814 registros coinciden (3,113 de 4,965 nombres; 23,027 por nombre con caracteres danados, truncado o con otro orden de palabras equivalente a un override); 2,126 cambian de division
+2026-11-27 11:18:51 [DEBUG]   9,373 registros (129 SNIES, Programas.xlsx) conservan el override de su nombre (programa renombrado)
+2026-11-27 11:18:55 [DEBUG]   Division fija por SNIES (Programas.xlsx): 3,052,620 registros (21,024 SNIES); 0 cambian de division
+2026-11-27 11:18:55 [DEBUG]   2,136 registros (124 SNIES, SNIES solo en parquets, por sus overrides) conservan el override de su nombre
+2026-11-27 11:18:56 [DEBUG]   Division fija por SNIES (ProgramasUN.xlsx): 26,216 registros (258 SNIES); 0 cambian de division
+2026-11-27 11:19:05 [INFO]   Division por nombre (registrados y nuevos): 14,962 registros; 69 cambian de division; 0 en revision
+2026-11-27 11:19:05 [DEBUG]   10 SNIES (Consolidado.parquet) renombrados: cada nombre conserva su division: [1682, 4266, 7773, 10282, 53352, 53776, 90624, 103551, 103896, 104313]
+2026-11-27 11:19:11 [INFO]   Resumen: 3,090,345 registros
+2026-11-27 11:19:11 [INFO]   Origen de la division:
+2026-11-27 11:19:11 [INFO]     Fija por ProgramasUN                                            26,063  (  0.8%)
+2026-11-27 11:19:11 [INFO]     Fija por Programas.xlsx (mismo SNIES)                        3,037,811  ( 98.3%)
+2026-11-27 11:19:11 [INFO]     Override por nombre                                             11,509  (  0.4%)
+2026-11-27 11:19:11 [INFO]     Votacion con SNIES conocido (retroalimentacion)                      0  (  0.0%)
+2026-11-27 11:19:11 [INFO]     Votacion sin SNIES conocido (nombre + NBC/CINE)                      0  (  0.0%)
+2026-11-27 11:19:11 [INFO]     Nombre registrado en la retroalimentacion (division fija)       14,962  (  0.5%)
+2026-11-27 11:19:11 [INFO]     Nombre nuevo de un SNIES registrado (votacion sin Capa 1)            0  (  0.0%)
+2026-11-27 11:19:11 [INFO]   Requieren revision                                                     0  (  0.0%)
+2026-11-27 11:19:11 [DEBUG]   Alertas inconsistencia: 2,244
+2026-11-27 11:19:11 [INFO] Distribucion por division:
+2026-11-27 11:19:11 [INFO]   INGENIERIAS                                              810,985 ( 26.2%)
+2026-11-27 11:19:11 [INFO]   ESCUELA DE NEGOCIOS                                      757,988 ( 24.5%)
+2026-11-27 11:19:11 [INFO]   CIENCIAS DE LA SALUD                                     355,118 ( 11.5%)
+2026-11-27 11:19:11 [INFO]   HUMANIDADES, ARTES Y CIENCIAS SOCIALES                   345,597 ( 11.2%)
+2026-11-27 11:19:11 [INFO]   DERECHO, CIENCIA POLITICA Y RELACIONES INTERNACIONALES   273,815 (  8.9%)
+2026-11-27 11:19:11 [INFO]   INSTITUTO DE EDUCACION                                   174,242 (  5.6%)
+2026-11-27 11:19:11 [INFO]   CIENCIAS BASICAS                                         116,499 (  3.8%)
+2026-11-27 11:19:11 [INFO]   OTRO                                                     106,256 (  3.4%)
+2026-11-27 11:19:11 [INFO]   ESCUELA DE ARQUITECTURA, URBANISMO Y DISEÑO              104,559 (  3.4%)
+2026-11-27 11:19:11 [INFO]   INSTITUTO DE IDIOMAS                                      45,286 (  1.5%)
+2026-11-27 11:19:12 [INFO]   La fuente cambio (3,092,724 filas en la salida anterior, 3,090,345 ahora): se compara por (SNIES, nombre)
+2026-11-27 11:19:18 [INFO]   Sin cambios de division en los 22,915 pares (SNIES, nombre) comunes con la salida anterior; 6 pares nuevos, 0 que ya no estan
+2026-11-27 11:19:18 [INFO]   Guardando parquet (3,090,345 filas)...
+2026-11-27 11:19:37 [INFO]   Integridad verificada: valores y tipos originales intactos (6.3s)
+2026-11-27 11:19:37 [INFO] Guardado: C:\Users\David\Desktop\CLASIFICAR-DIVISIONES-UNINORTE-SNIES\Salidas\Consolidado.parquet
+2026-11-27 11:19:37 [INFO]   Revision: 0 programas (0 registros) -> C:\Users\David\Desktop\CLASIFICAR-DIVISIONES-UNINORTE-SNIES\Revision\Revision Consolidado.xlsx
+2026-11-27 11:19:37 [DEBUG] Procesado en 106.9s
+2026-11-27 11:19:37 [INFO] ✔ Consolidado.parquet: 3,090,345 registros · 0 programas por revisar · sin cambios · integridad verificada · 1m47s
+
+────────────────────────────────────────────────────────────
+2026-11-27 11:19:55 [INFO] [3/7] Procesando: Estudiantes inscritos.parquet
+2026-11-27 11:19:56 [INFO]   609,202 filas: procesando en 2 lotes de 500,000
+2026-11-27 11:19:56 [DEBUG]   Pre-normalizando columnas...
+2026-11-27 11:19:59 [DEBUG]   Pre-normalizacion completada en 3.0s
+2026-11-27 11:20:00 [DEBUG]   500,000 registros -> 30,810 combinaciones unicas (6.2%). Clasificando...
+2026-11-27 11:20:02 [DEBUG]   Clasificacion completada: 500,000 registros en 5.6s (cache: 30,810 reutilizados)
+2026-11-27 11:20:02 [DEBUG]   Pre-normalizando columnas...
+2026-11-27 11:20:02 [DEBUG]   Pre-normalizacion completada en 0.6s
+2026-11-27 11:20:03 [DEBUG]   109,202 registros -> 13,849 combinaciones unicas (12.7%). Clasificando...
+2026-11-27 11:20:03 [DEBUG]   Clasificacion completada: 109,202 registros en 1.2s (cache: 13,849 reutilizados)
+2026-11-27 11:20:03 [DEBUG]   Cache de clasificacion: 41,156 combinaciones (+0 de este archivo)
+2026-11-27 11:20:03 [DEBUG]   Refinamiento: 593 BAJA, 39 MEDIA
+2026-11-27 11:20:04 [DEBUG]     Consenso: 654 grupos con dominancia >= 90%
+2026-11-27 11:20:04 [DEBUG]     Keywords profundo: 577 registros a evaluar
+2026-11-27 11:20:05 [DEBUG]     Keywords: substring completado (241 keywords)
+2026-11-27 11:20:05 [DEBUG]     Prefijos: 23 registros sin match por substring (2 nombres distintos)
+2026-11-27 11:20:05 [INFO]   Refinamiento completado: 20 mejorados (16 consenso, 4 keywords; BAJA: 593 -> 573, MEDIA: 39 -> 43)
+2026-11-27 11:20:06 [INFO]   Override por nombre: 264,445 registros coinciden (2,697 de 4,965 nombres; 4,286 por nombre con caracteres danados, truncado o con otro orden de palabras equivalente a un override); 605 cambian de division
+2026-11-27 11:20:06 [DEBUG]   2,042 registros (86 SNIES, Programas.xlsx) conservan el override de su nombre (programa renombrado)
+2026-11-27 11:20:07 [DEBUG]   Division fija por SNIES (Programas.xlsx): 601,762 registros (19,236 SNIES); 0 cambian de division
+2026-11-27 11:20:07 [DEBUG]   82 registros (13 SNIES, SNIES solo en parquets, por sus overrides) conservan el override de su nombre
+2026-11-27 11:20:07 [DEBUG]   Division fija por SNIES (ProgramasUN.xlsx): 5,316 registros (242 SNIES); 0 cambian de division
+2026-11-27 11:20:09 [INFO]   Division por nombre (registrados y nuevos): 2,844 registros; 12 cambian de division; 0 en revision
+2026-11-27 11:20:09 [DEBUG]   7 SNIES (Estudiantes inscritos.parquet) renombrados: cada nombre conserva su division: [1682, 4266, 7773, 53776, 103551, 103896, 104313]
+2026-11-27 11:20:10 [INFO]   Resumen: 609,202 registros
+2026-11-27 11:20:10 [INFO]   Origen de la division:
+2026-11-27 11:20:10 [INFO]     Fija por ProgramasUN                                             5,289  (  0.9%)
+2026-11-27 11:20:10 [INFO]     Fija por Programas.xlsx (mismo SNIES)                          598,945  ( 98.3%)
+2026-11-27 11:20:10 [INFO]     Override por nombre                                              2,124  (  0.3%)
+2026-11-27 11:20:10 [INFO]     Votacion con SNIES conocido (retroalimentacion)                      0  (  0.0%)
+2026-11-27 11:20:10 [INFO]     Votacion sin SNIES conocido (nombre + NBC/CINE)                      0  (  0.0%)
+2026-11-27 11:20:10 [INFO]     Nombre registrado en la retroalimentacion (division fija)        2,844  (  0.5%)
+2026-11-27 11:20:10 [INFO]     Nombre nuevo de un SNIES registrado (votacion sin Capa 1)            0  (  0.0%)
+2026-11-27 11:20:10 [INFO]   Requieren revision                                                     0  (  0.0%)
+2026-11-27 11:20:10 [DEBUG]   Alertas inconsistencia: 632
+2026-11-27 11:20:10 [INFO] Distribucion por division:
+2026-11-27 11:20:10 [INFO]   INGENIERIAS                                              158,444 ( 26.0%)
+2026-11-27 11:20:10 [INFO]   ESCUELA DE NEGOCIOS                                      146,122 ( 24.0%)
+2026-11-27 11:20:10 [INFO]   CIENCIAS DE LA SALUD                                      70,552 ( 11.6%)
+2026-11-27 11:20:10 [INFO]   HUMANIDADES, ARTES Y CIENCIAS SOCIALES                    70,379 ( 11.6%)
+2026-11-27 11:20:10 [INFO]   DERECHO, CIENCIA POLITICA Y RELACIONES INTERNACIONALES    54,898 (  9.0%)
+2026-11-27 11:20:10 [INFO]   INSTITUTO DE EDUCACION                                    34,164 (  5.6%)
+2026-11-27 11:20:10 [INFO]   CIENCIAS BASICAS                                          23,523 (  3.9%)
+2026-11-27 11:20:10 [INFO]   OTRO                                                      22,125 (  3.6%)
+2026-11-27 11:20:10 [INFO]   ESCUELA DE ARQUITECTURA, URBANISMO Y DISEÑO               20,010 (  3.3%)
+2026-11-27 11:20:10 [INFO]   INSTITUTO DE IDIOMAS                                       8,985 (  1.5%)
+2026-11-27 11:20:11 [INFO]   Sin cambios de division respecto a la salida anterior (609,202 registros)
+2026-11-27 11:20:11 [INFO]   Guardando parquet (609,202 filas)...
+2026-11-27 11:20:14 [INFO]   Integridad verificada: valores y tipos originales intactos (1.7s)
+2026-11-27 11:20:14 [INFO] Guardado: C:\Users\David\Desktop\CLASIFICAR-DIVISIONES-UNINORTE-SNIES\Salidas\Estudiantes inscritos.parquet
+2026-11-27 11:20:14 [INFO]   Revision: 0 programas (0 registros) -> C:\Users\David\Desktop\CLASIFICAR-DIVISIONES-UNINORTE-SNIES\Revision\Revision Estudiantes inscritos.xlsx
+2026-11-27 11:20:14 [DEBUG] Procesado en 18.7s
+2026-11-27 11:20:14 [INFO] ✔ Estudiantes inscritos.parquet: 609,202 registros · 0 programas por revisar · sin cambios · integridad verificada · 18.7s
+
+────────────────────────────────────────────────────────────
+2026-11-27 11:20:18 [INFO] [4/7] Procesando: Estudiantes admitidos.parquet
+2026-11-27 11:20:19 [INFO]   579,363 filas: procesando en 2 lotes de 500,000
+2026-11-27 11:20:19 [DEBUG]   Pre-normalizando columnas...
+2026-11-27 11:20:22 [DEBUG]   Pre-normalizacion completada en 2.9s
+2026-11-27 11:20:22 [DEBUG]   500,000 registros -> 32,868 combinaciones unicas (6.6%). Clasificando...
+2026-11-27 11:20:24 [DEBUG]   Clasificacion completada: 500,000 registros en 5.2s (cache: 32,868 reutilizados)
+2026-11-27 11:20:24 [DEBUG]   Pre-normalizando columnas...
+2026-11-27 11:20:24 [DEBUG]   Pre-normalizacion completada en 0.5s
+2026-11-27 11:20:24 [DEBUG]   79,363 registros -> 13,110 combinaciones unicas (16.5%). Clasificando...
+2026-11-27 11:20:25 [DEBUG]   Clasificacion completada: 79,363 registros en 1.0s (cache: 13,110 reutilizados)
+2026-11-27 11:20:25 [DEBUG]   Cache de clasificacion: 41,156 combinaciones (+0 de este archivo)
+2026-11-27 11:20:25 [DEBUG]   Refinamiento: 330 BAJA, 38 MEDIA
+2026-11-27 11:20:26 [DEBUG]     Consenso: 647 grupos con dominancia >= 90%
+2026-11-27 11:20:26 [DEBUG]     Keywords profundo: 314 registros a evaluar
+2026-11-27 11:20:26 [DEBUG]     Keywords: substring completado (241 keywords)
+2026-11-27 11:20:26 [DEBUG]     Prefijos: 19 registros sin match por substring (2 nombres distintos)
+2026-11-27 11:20:26 [INFO]   Refinamiento completado: 20 mejorados (16 consenso, 4 keywords; BAJA: 330 -> 310, MEDIA: 38 -> 42)
+2026-11-27 11:20:27 [INFO]   Override por nombre: 252,841 registros coinciden (2,691 de 4,965 nombres; 4,538 por nombre con caracteres danados, truncado o con otro orden de palabras equivalente a un override); 340 cambian de division
+2026-11-27 11:20:28 [DEBUG]   1,705 registros (88 SNIES, Programas.xlsx) conservan el override de su nombre (programa renombrado)
+2026-11-27 11:20:28 [DEBUG]   Division fija por SNIES (Programas.xlsx): 572,675 registros (18,853 SNIES); 0 cambian de division
+2026-11-27 11:20:28 [DEBUG]   71 registros (12 SNIES, SNIES solo en parquets, por sus overrides) conservan el override de su nombre
+2026-11-27 11:20:29 [DEBUG]   Division fija por SNIES (ProgramasUN.xlsx): 4,912 registros (231 SNIES); 0 cambian de division
+2026-11-27 11:20:30 [INFO]   Division por nombre (registrados y nuevos): 2,814 registros; 12 cambian de division; 0 en revision
+2026-11-27 11:20:30 [DEBUG]   8 SNIES (Estudiantes admitidos.parquet) renombrados: cada nombre conserva su division: [1682, 4266, 7773, 53352, 53776, 103551, 103896, 104313]
+2026-11-27 11:20:32 [INFO]   Resumen: 579,363 registros
+2026-11-27 11:20:32 [INFO]   Origen de la division:
+2026-11-27 11:20:32 [INFO]     Fija por ProgramasUN                                             4,887  (  0.8%)
+2026-11-27 11:20:32 [INFO]     Fija por Programas.xlsx (mismo SNIES)                          569,886  ( 98.4%)
+2026-11-27 11:20:32 [INFO]     Override por nombre                                              1,776  (  0.3%)
+2026-11-27 11:20:32 [INFO]     Votacion con SNIES conocido (retroalimentacion)                      0  (  0.0%)
+2026-11-27 11:20:32 [INFO]     Votacion sin SNIES conocido (nombre + NBC/CINE)                      0  (  0.0%)
+2026-11-27 11:20:32 [INFO]     Nombre registrado en la retroalimentacion (division fija)        2,814  (  0.5%)
+2026-11-27 11:20:32 [INFO]     Nombre nuevo de un SNIES registrado (votacion sin Capa 1)            0  (  0.0%)
+2026-11-27 11:20:32 [INFO]   Requieren revision                                                     0  (  0.0%)
+2026-11-27 11:20:32 [DEBUG]   Alertas inconsistencia: 368
+2026-11-27 11:20:32 [INFO] Distribucion por division:
+2026-11-27 11:20:32 [INFO]   INGENIERIAS                                              152,275 ( 26.3%)
+2026-11-27 11:20:32 [INFO]   ESCUELA DE NEGOCIOS                                      142,103 ( 24.5%)
+2026-11-27 11:20:32 [INFO]   CIENCIAS DE LA SALUD                                      66,847 ( 11.5%)
+2026-11-27 11:20:32 [INFO]   HUMANIDADES, ARTES Y CIENCIAS SOCIALES                    65,696 ( 11.3%)
+2026-11-27 11:20:32 [INFO]   DERECHO, CIENCIA POLITICA Y RELACIONES INTERNACIONALES    51,240 (  8.8%)
+2026-11-27 11:20:32 [INFO]   INSTITUTO DE EDUCACION                                    30,515 (  5.3%)
+2026-11-27 11:20:32 [INFO]   CIENCIAS BASICAS                                          22,013 (  3.8%)
+2026-11-27 11:20:32 [INFO]   OTRO                                                      20,201 (  3.5%)
+2026-11-27 11:20:32 [INFO]   ESCUELA DE ARQUITECTURA, URBANISMO Y DISEÑO               20,051 (  3.5%)
+2026-11-27 11:20:32 [INFO]   INSTITUTO DE IDIOMAS                                       8,422 (  1.5%)
+2026-11-27 11:20:32 [INFO]   Sin cambios de division respecto a la salida anterior (579,363 registros)
+2026-11-27 11:20:32 [INFO]   Guardando parquet (579,363 filas)...
+2026-11-27 11:20:36 [INFO]   Integridad verificada: valores y tipos originales intactos (1.6s)
+2026-11-27 11:20:36 [INFO] Guardado: C:\Users\David\Desktop\CLASIFICAR-DIVISIONES-UNINORTE-SNIES\Salidas\Estudiantes admitidos.parquet
+2026-11-27 11:20:36 [INFO]   Revision: 0 programas (0 registros) -> C:\Users\David\Desktop\CLASIFICAR-DIVISIONES-UNINORTE-SNIES\Revision\Revision Estudiantes admitidos.xlsx
+2026-11-27 11:20:36 [DEBUG] Procesado en 17.3s
+2026-11-27 11:20:36 [INFO] ✔ Estudiantes admitidos.parquet: 579,363 registros · 0 programas por revisar · sin cambios · integridad verificada · 17.3s
+
+────────────────────────────────────────────────────────────
+2026-11-27 11:20:39 [INFO] [5/7] Procesando: Estudiantes matriculados.parquet
+2026-11-27 11:20:40 [INFO]   846,018 filas: procesando en 2 lotes de 500,000
+2026-11-27 11:20:40 [DEBUG]   Pre-normalizando columnas...
+2026-11-27 11:20:43 [DEBUG]   Pre-normalizacion completada en 2.7s
+2026-11-27 11:20:43 [DEBUG]   500,000 registros -> 29,156 combinaciones unicas (5.8%). Clasificando...
+2026-11-27 11:20:45 [DEBUG]   Clasificacion completada: 500,000 registros en 4.8s (cache: 29,156 reutilizados)
+2026-11-27 11:20:45 [DEBUG]   Pre-normalizando columnas...
+2026-11-27 11:20:47 [DEBUG]   Pre-normalizacion completada en 2.0s
+2026-11-27 11:20:47 [DEBUG]   346,018 registros -> 19,466 combinaciones unicas (5.6%). Clasificando...
+2026-11-27 11:20:48 [DEBUG]   Clasificacion completada: 346,018 registros en 3.5s (cache: 19,466 reutilizados)
+2026-11-27 11:20:48 [DEBUG]   Cache de clasificacion: 41,156 combinaciones (+0 de este archivo)
+2026-11-27 11:20:48 [DEBUG]   Refinamiento: 679 BAJA, 36 MEDIA
+2026-11-27 11:20:49 [DEBUG]     Consenso: 681 grupos con dominancia >= 90%
+2026-11-27 11:20:50 [DEBUG]     Keywords profundo: 659 registros a evaluar
+2026-11-27 11:20:50 [DEBUG]     Keywords: substring completado (241 keywords)
+2026-11-27 11:20:50 [DEBUG]     Prefijos: 27 registros sin match por substring (3 nombres distintos)
+2026-11-27 11:20:50 [INFO]   Refinamiento completado: 23 mejorados (20 consenso, 3 keywords; BAJA: 679 -> 656, MEDIA: 36 -> 39)
+2026-11-27 11:20:52 [INFO]   Override por nombre: 372,517 registros coinciden (2,793 de 4,965 nombres; 6,866 por nombre con caracteres danados, truncado o con otro orden de palabras equivalente a un override); 681 cambian de division
+2026-11-27 11:20:52 [DEBUG]   2,478 registros (92 SNIES, Programas.xlsx) conservan el override de su nombre (programa renombrado)
+2026-11-27 11:20:53 [DEBUG]   Division fija por SNIES (Programas.xlsx): 835,927 registros (19,505 SNIES); 0 cambian de division
+2026-11-27 11:20:53 [DEBUG]   783 registros (54 SNIES, SNIES solo en parquets, por sus overrides) conservan el override de su nombre
+2026-11-27 11:20:53 [DEBUG]   Division fija por SNIES (ProgramasUN.xlsx): 6,830 registros (226 SNIES); 0 cambian de division
+2026-11-27 11:20:55 [INFO]   Division por nombre (registrados y nuevos): 3,893 registros; 22 cambian de division; 0 en revision
+2026-11-27 11:20:56 [DEBUG]   8 SNIES (Estudiantes matriculados.parquet) renombrados: cada nombre conserva su division: [1682, 7773, 53352, 53776, 90624, 103551, 103896, 104313]
+2026-11-27 11:20:58 [INFO]   Resumen: 846,018 registros
+2026-11-27 11:20:58 [INFO]   Origen de la division:
+2026-11-27 11:20:58 [INFO]     Fija por ProgramasUN                                             6,778  (  0.8%)
+2026-11-27 11:20:58 [INFO]     Fija por Programas.xlsx (mismo SNIES)                          832,086  ( 98.4%)
+2026-11-27 11:20:58 [INFO]     Override por nombre                                              3,261  (  0.4%)
+2026-11-27 11:20:58 [INFO]     Votacion con SNIES conocido (retroalimentacion)                      0  (  0.0%)
+2026-11-27 11:20:58 [INFO]     Votacion sin SNIES conocido (nombre + NBC/CINE)                      0  (  0.0%)
+2026-11-27 11:20:58 [INFO]     Nombre registrado en la retroalimentacion (division fija)        3,893  (  0.5%)
+2026-11-27 11:20:58 [INFO]     Nombre nuevo de un SNIES registrado (votacion sin Capa 1)            0  (  0.0%)
+2026-11-27 11:20:58 [INFO]   Requieren revision                                                     0  (  0.0%)
+2026-11-27 11:20:58 [DEBUG]   Alertas inconsistencia: 715
+2026-11-27 11:20:58 [INFO] Distribucion por division:
+2026-11-27 11:20:58 [INFO]   INGENIERIAS                                              222,914 ( 26.3%)
+2026-11-27 11:20:58 [INFO]   ESCUELA DE NEGOCIOS                                      200,688 ( 23.7%)
+2026-11-27 11:20:58 [INFO]   CIENCIAS DE LA SALUD                                      97,289 ( 11.5%)
+2026-11-27 11:20:58 [INFO]   HUMANIDADES, ARTES Y CIENCIAS SOCIALES                    94,610 ( 11.2%)
+2026-11-27 11:20:58 [INFO]   DERECHO, CIENCIA POLITICA Y RELACIONES INTERNACIONALES    72,945 (  8.6%)
+2026-11-27 11:20:58 [INFO]   INSTITUTO DE EDUCACION                                    52,408 (  6.2%)
+2026-11-27 11:20:58 [INFO]   CIENCIAS BASICAS                                          32,900 (  3.9%)
+2026-11-27 11:20:58 [INFO]   OTRO                                                      31,263 (  3.7%)
+2026-11-27 11:20:58 [INFO]   ESCUELA DE ARQUITECTURA, URBANISMO Y DISEÑO               27,185 (  3.2%)
+2026-11-27 11:20:58 [INFO]   INSTITUTO DE IDIOMAS                                      13,816 (  1.6%)
+2026-11-27 11:20:58 [INFO]   Sin cambios de division respecto a la salida anterior (846,018 registros)
+2026-11-27 11:20:58 [INFO]   Guardando parquet (846,018 filas)...
+2026-11-27 11:21:03 [INFO]   Integridad verificada: valores y tipos originales intactos (2.2s)
+2026-11-27 11:21:03 [INFO] Guardado: C:\Users\David\Desktop\CLASIFICAR-DIVISIONES-UNINORTE-SNIES\Salidas\Estudiantes matriculados.parquet
+2026-11-27 11:21:03 [INFO]   Revision: 0 programas (0 registros) -> C:\Users\David\Desktop\CLASIFICAR-DIVISIONES-UNINORTE-SNIES\Revision\Revision Estudiantes matriculados.xlsx
+2026-11-27 11:21:03 [DEBUG] Procesado en 23.6s
+2026-11-27 11:21:03 [INFO] ✔ Estudiantes matriculados.parquet: 846,018 registros · 0 programas por revisar · sin cambios · integridad verificada · 23.6s
+
+────────────────────────────────────────────────────────────
+2026-11-27 11:21:09 [INFO] [6/7] Procesando: Estudiantes matriculados en primer curso.parquet
+2026-11-27 11:21:09 [INFO]   549,909 filas: procesando en 2 lotes de 500,000
+2026-11-27 11:21:09 [DEBUG]   Pre-normalizando columnas...
+2026-11-27 11:21:12 [DEBUG]   Pre-normalizacion completada en 2.9s
+2026-11-27 11:21:12 [DEBUG]   500,000 registros -> 31,689 combinaciones unicas (6.3%). Clasificando...
+2026-11-27 11:21:14 [DEBUG]   Clasificacion completada: 500,000 registros en 5.0s (cache: 31,689 reutilizados)
+2026-11-27 11:21:14 [DEBUG]   Pre-normalizando columnas...
+2026-11-27 11:21:14 [DEBUG]   Pre-normalizacion completada en 0.3s
+2026-11-27 11:21:14 [DEBUG]   49,909 registros -> 7,426 combinaciones unicas (14.9%). Clasificando...
+2026-11-27 11:21:15 [DEBUG]   Clasificacion completada: 49,909 registros en 0.6s (cache: 7,426 reutilizados)
+2026-11-27 11:21:15 [DEBUG]   Cache de clasificacion: 41,156 combinaciones (+0 de este archivo)
+2026-11-27 11:21:15 [DEBUG]   Refinamiento: 319 BAJA, 36 MEDIA
+2026-11-27 11:21:16 [DEBUG]     Consenso: 649 grupos con dominancia >= 90%
+2026-11-27 11:21:16 [DEBUG]     Keywords profundo: 303 registros a evaluar
+2026-11-27 11:21:16 [DEBUG]     Keywords: substring completado (241 keywords)
+2026-11-27 11:21:16 [DEBUG]     Prefijos: 19 registros sin match por substring (2 nombres distintos)
+2026-11-27 11:21:16 [INFO]   Refinamiento completado: 18 mejorados (16 consenso, 2 keywords; BAJA: 319 -> 301, MEDIA: 36 -> 38)
+2026-11-27 11:21:17 [INFO]   Override por nombre: 238,761 registros coinciden (2,606 de 4,965 nombres; 3,967 por nombre con caracteres danados, truncado o con otro orden de palabras equivalente a un override); 320 cambian de division
+2026-11-27 11:21:17 [DEBUG]   1,609 registros (88 SNIES, Programas.xlsx) conservan el override de su nombre (programa renombrado)
+2026-11-27 11:21:18 [DEBUG]   Division fija por SNIES (Programas.xlsx): 543,860 registros (18,249 SNIES); 0 cambian de division
+2026-11-27 11:21:18 [DEBUG]   52 registros (9 SNIES, SNIES solo en parquets, por sus overrides) conservan el override de su nombre
+2026-11-27 11:21:18 [DEBUG]   Division fija por SNIES (ProgramasUN.xlsx): 4,388 registros (220 SNIES); 0 cambian de division
+2026-11-27 11:21:20 [INFO]   Division por nombre (registrados y nuevos): 2,694 registros; 10 cambian de division; 0 en revision
+2026-11-27 11:21:20 [DEBUG]   8 SNIES (Estudiantes matriculados en primer curso.parquet) renombrados: cada nombre conserva su division: [1682, 4266, 7773, 53352, 53776, 103551, 103896, 104313]
+2026-11-27 11:21:21 [INFO]   Resumen: 549,909 registros
+2026-11-27 11:21:21 [INFO]   Origen de la division:
+2026-11-27 11:21:21 [INFO]     Fija por ProgramasUN                                             4,366  (  0.8%)
+2026-11-27 11:21:21 [INFO]     Fija por Programas.xlsx (mismo SNIES)                          541,188  ( 98.4%)
+2026-11-27 11:21:21 [INFO]     Override por nombre                                              1,661  (  0.3%)
+2026-11-27 11:21:21 [INFO]     Votacion con SNIES conocido (retroalimentacion)                      0  (  0.0%)
+2026-11-27 11:21:21 [INFO]     Votacion sin SNIES conocido (nombre + NBC/CINE)                      0  (  0.0%)
+2026-11-27 11:21:21 [INFO]     Nombre registrado en la retroalimentacion (division fija)        2,694  (  0.5%)
+2026-11-27 11:21:21 [INFO]     Nombre nuevo de un SNIES registrado (votacion sin Capa 1)            0  (  0.0%)
+2026-11-27 11:21:21 [INFO]   Requieren revision                                                     0  (  0.0%)
+2026-11-27 11:21:21 [DEBUG]   Alertas inconsistencia: 355
+2026-11-27 11:21:21 [INFO] Distribucion por division:
+2026-11-27 11:21:21 [INFO]   INGENIERIAS                                              144,205 ( 26.2%)
+2026-11-27 11:21:21 [INFO]   ESCUELA DE NEGOCIOS                                      134,771 ( 24.5%)
+2026-11-27 11:21:21 [INFO]   CIENCIAS DE LA SALUD                                      64,121 ( 11.7%)
+2026-11-27 11:21:21 [INFO]   HUMANIDADES, ARTES Y CIENCIAS SOCIALES                    62,764 ( 11.4%)
+2026-11-27 11:21:21 [INFO]   DERECHO, CIENCIA POLITICA Y RELACIONES INTERNACIONALES    48,400 (  8.8%)
+2026-11-27 11:21:21 [INFO]   INSTITUTO DE EDUCACION                                    28,451 (  5.2%)
+2026-11-27 11:21:21 [INFO]   CIENCIAS BASICAS                                          21,060 (  3.8%)
+2026-11-27 11:21:21 [INFO]   ESCUELA DE ARQUITECTURA, URBANISMO Y DISEÑO               19,183 (  3.5%)
+2026-11-27 11:21:21 [INFO]   OTRO                                                      18,703 (  3.4%)
+2026-11-27 11:21:21 [INFO]   INSTITUTO DE IDIOMAS                                       8,251 (  1.5%)
+2026-11-27 11:21:21 [INFO]   Sin cambios de division respecto a la salida anterior (549,909 registros)
+2026-11-27 11:21:21 [INFO]   Guardando parquet (549,909 filas)...
+2026-11-27 11:21:23 [INFO]   Integridad verificada: valores y tipos originales intactos (1.2s)
+2026-11-27 11:21:23 [INFO] Guardado: C:\Users\David\Desktop\CLASIFICAR-DIVISIONES-UNINORTE-SNIES\Salidas\Estudiantes matriculados en primer curso.parquet
+2026-11-27 11:21:23 [INFO]   Revision: 0 programas (0 registros) -> C:\Users\David\Desktop\CLASIFICAR-DIVISIONES-UNINORTE-SNIES\Revision\Revision Estudiantes matriculados en primer curso.xlsx
+2026-11-27 11:21:23 [DEBUG] Procesado en 14.8s
+2026-11-27 11:21:23 [INFO] ✔ Estudiantes matriculados en primer curso.parquet: 549,909 registros · 0 programas por revisar · sin cambios · integridad verificada · 14.8s
+
+────────────────────────────────────────────────────────────
+2026-11-27 11:21:27 [INFO] [7/7] Procesando: Estudiantes graduados.parquet
+2026-11-27 11:21:27 [INFO]   505,853 filas: procesando en 2 lotes de 500,000
+2026-11-27 11:21:27 [DEBUG]   Pre-normalizando columnas...
+2026-11-27 11:21:30 [DEBUG]   Pre-normalizacion completada en 2.6s
+2026-11-27 11:21:31 [DEBUG]   500,000 registros -> 31,000 combinaciones unicas (6.2%). Clasificando...
+2026-11-27 11:21:32 [DEBUG]   Clasificacion completada: 500,000 registros en 4.7s (cache: 31,000 reutilizados)
+2026-11-27 11:21:32 [DEBUG]   Pre-normalizando columnas...
+2026-11-27 11:21:32 [DEBUG]   Pre-normalizacion completada en 0.1s
+2026-11-27 11:21:32 [DEBUG]   5,853 registros -> 1,271 combinaciones unicas (21.7%). Clasificando...
+2026-11-27 11:21:32 [DEBUG]   Clasificacion completada: 5,853 registros en 0.1s (cache: 1,271 reutilizados)
+2026-11-27 11:21:32 [DEBUG]   Cache de clasificacion: 41,156 combinaciones (+0 de este archivo)
+2026-11-27 11:21:32 [DEBUG]   Refinamiento: 174 BAJA, 0 MEDIA
+2026-11-27 11:21:33 [DEBUG]     Consenso: 649 grupos con dominancia >= 90%
+2026-11-27 11:21:34 [DEBUG]     Keywords profundo: 160 registros a evaluar
+2026-11-27 11:21:34 [DEBUG]     Keywords: substring completado (241 keywords)
+2026-11-27 11:21:34 [DEBUG]     Prefijos: 18 registros sin match por substring (1 nombres distintos)
+2026-11-27 11:21:34 [INFO]   Refinamiento completado: 14 mejorados (14 consenso, 0 keywords; BAJA: 174 -> 160, MEDIA: 0 -> 0)
+2026-11-27 11:21:35 [INFO]   Override por nombre: 222,250 registros coinciden (2,493 de 4,965 nombres; 3,370 por nombre con caracteres danados, truncado o con otro orden de palabras equivalente a un override); 180 cambian de division
+2026-11-27 11:21:35 [DEBUG]   1,539 registros (110 SNIES, Programas.xlsx) conservan el override de su nombre (programa renombrado)
+2026-11-27 11:21:35 [DEBUG]   Division fija por SNIES (Programas.xlsx): 498,396 registros (17,892 SNIES); 0 cambian de division
+2026-11-27 11:21:35 [DEBUG]   1,148 registros (117 SNIES, SNIES solo en parquets, por sus overrides) conservan el override de su nombre
+2026-11-27 11:21:36 [DEBUG]   Division fija por SNIES (ProgramasUN.xlsx): 4,770 registros (238 SNIES); 0 cambian de division
+2026-11-27 11:21:37 [INFO]   Division por nombre (registrados y nuevos): 2,717 registros; 13 cambian de division; 0 en revision
+2026-11-27 11:21:37 [DEBUG]   8 SNIES (Estudiantes graduados.parquet) renombrados: cada nombre conserva su division: [1682, 7773, 10282, 53352, 53776, 90624, 103551, 103896]
+2026-11-27 11:21:38 [INFO]   Resumen: 505,853 registros
+2026-11-27 11:21:38 [INFO]   Origen de la division:
+2026-11-27 11:21:38 [INFO]     Fija por ProgramasUN                                             4,743  (  0.9%)
+2026-11-27 11:21:38 [INFO]     Fija por Programas.xlsx (mismo SNIES)                          495,706  ( 98.0%)
+2026-11-27 11:21:38 [INFO]     Override por nombre                                              2,687  (  0.5%)
+2026-11-27 11:21:38 [INFO]     Votacion con SNIES conocido (retroalimentacion)                      0  (  0.0%)
+2026-11-27 11:21:38 [INFO]     Votacion sin SNIES conocido (nombre + NBC/CINE)                      0  (  0.0%)
+2026-11-27 11:21:38 [INFO]     Nombre registrado en la retroalimentacion (division fija)        2,717  (  0.5%)
+2026-11-27 11:21:38 [INFO]     Nombre nuevo de un SNIES registrado (votacion sin Capa 1)            0  (  0.0%)
+2026-11-27 11:21:38 [INFO]   Requieren revision                                                     0  (  0.0%)
+2026-11-27 11:21:38 [DEBUG]   Alertas inconsistencia: 174
+2026-11-27 11:21:38 [INFO] Distribucion por division:
+2026-11-27 11:21:38 [INFO]   ESCUELA DE NEGOCIOS                                      134,304 ( 26.6%)
+2026-11-27 11:21:38 [INFO]   INGENIERIAS                                              133,147 ( 26.3%)
+2026-11-27 11:21:38 [INFO]   CIENCIAS DE LA SALUD                                      56,309 ( 11.1%)
+2026-11-27 11:21:38 [INFO]   HUMANIDADES, ARTES Y CIENCIAS SOCIALES                    52,148 ( 10.3%)
+2026-11-27 11:21:38 [INFO]   DERECHO, CIENCIA POLITICA Y RELACIONES INTERNACIONALES    46,332 (  9.2%)
+2026-11-27 11:21:38 [INFO]   INSTITUTO DE EDUCACION                                    28,704 (  5.7%)
+2026-11-27 11:21:38 [INFO]   ESCUELA DE ARQUITECTURA, URBANISMO Y DISEÑO               18,130 (  3.6%)
+2026-11-27 11:21:38 [INFO]   CIENCIAS BASICAS                                          17,003 (  3.4%)
+2026-11-27 11:21:38 [INFO]   OTRO                                                      13,964 (  2.8%)
+2026-11-27 11:21:38 [INFO]   INSTITUTO DE IDIOMAS                                       5,812 (  1.1%)
+2026-11-27 11:21:38 [INFO]   La fuente cambio (508,232 filas en la salida anterior, 505,853 ahora): se compara por (SNIES, nombre)
+2026-11-27 11:21:40 [INFO]   Sin cambios de division en los 18,653 pares (SNIES, nombre) comunes con la salida anterior; 35 pares nuevos, 109 que ya no estan
+2026-11-27 11:21:40 [INFO]   Guardando parquet (505,853 filas)...
+2026-11-27 11:21:43 [INFO]   Integridad verificada: valores y tipos originales intactos (1.5s)
+2026-11-27 11:21:43 [INFO] Guardado: C:\Users\David\Desktop\CLASIFICAR-DIVISIONES-UNINORTE-SNIES\Salidas\Estudiantes graduados.parquet
+2026-11-27 11:21:43 [INFO]   Revision: 0 programas (0 registros) -> C:\Users\David\Desktop\CLASIFICAR-DIVISIONES-UNINORTE-SNIES\Revision\Revision Estudiantes graduados.xlsx
+2026-11-27 11:21:43 [DEBUG] Procesado en 15.6s
+2026-11-27 11:21:43 [INFO] ✔ Estudiantes graduados.parquet: 505,853 registros · 0 programas por revisar · sin cambios · integridad verificada · 15.6s
+2026-11-27 11:21:47 [INFO] 15 SNIES renombrados con divisiones distintas por nombre (cada nombre con su decision; permitido; detalle en el log o con --verbose)
+2026-11-27 11:21:47 [DEBUG]   SNIES 1682: 'tecnologia en gestion agropecuaria' -> OTRO; 'tecnologia en gestion de agronegocios' -> ESCUELA DE NEGOCIOS; 'tecnolog¿a en gesti¿n de agronegocios' -> ESCUELA DE NEGOCIOS
+2026-11-27 11:21:47 [DEBUG]   SNIES 2086: 'tecnologia en seguridad aeroportuaria' -> INGENIERIAS; 'tecnologia en seguridad y defensa aeroespacial' -> OTRO
+2026-11-27 11:21:47 [DEBUG]   SNIES 4266: 'especializacion en educacion ambiental y desarrollo de la comunidad' -> INSTITUTO DE EDUCACION; 'tecnologia en gestion empresarial' -> ESCUELA DE NEGOCIOS
+2026-11-27 11:21:47 [DEBUG]   SNIES 7773: 'ciencias de la computacion e inteligencia artificial' -> CIENCIAS BASICAS; 'ciencias de la computaci¿n e inteligencia artificial' -> CIENCIAS BASICAS; 'ingenieria de sistemas y telecomunicaciones' -> INGENIERIAS
+2026-11-27 11:21:47 [DEBUG]   SNIES 8591: 'especializacion en informatica y multimedia en educacion' -> INSTITUTO DE EDUCACION; 'especializacion en informatica y multimedios' -> INGENIERIAS
+2026-11-27 11:21:47 [DEBUG]   SNIES 10282: 'licenciatura en educacion basica con enfasis en humanidades lengua castellana e idioma extranjero' -> INSTITUTO DE EDUCACION; 'licenciatura en lengua castellana' -> INSTITUTO DE IDIOMAS
+2026-11-27 11:21:47 [DEBUG]   SNIES 53052: 'ingenieria matematica' -> INGENIERIAS; 'matematicas aplicadas' -> CIENCIAS BASICAS
+2026-11-27 11:21:47 [DEBUG]   SNIES 53352: 'licenciatura en educacion basica con enfasis en matematicas' -> INSTITUTO DE EDUCACION; 'licenciatura en matematicas' -> CIENCIAS BASICAS
+2026-11-27 11:21:47 [DEBUG]   SNIES 53776: 'profesional en ciencias del deporte' -> CIENCIAS DE LA SALUD; 'profesional en ciencias del deporte y la educacion fisica' -> INSTITUTO DE EDUCACION
+2026-11-27 11:21:47 [DEBUG]   SNIES 90624: 'tecnica profesional en procesos comunicativos empresariales' -> ESCUELA DE NEGOCIOS; 'tecnica profesional en realizacion de piezas periodisticas' -> HUMANIDADES, ARTES Y CIENCIAS SOCIALES
+2026-11-27 11:21:47 [DEBUG]   SNIES 103551: 'maestria en seguridad alimentaria y nutricional' -> CIENCIAS DE LA SALUD; 'maestria en soberania y seguridad alimentaria y nutricional' -> DERECHO, CIENCIA POLITICA Y RELACIONES INTERNACIONALES
+2026-11-27 11:21:47 [DEBUG]   SNIES 103896: 'maestria en educacion superior en salud' -> INSTITUTO DE EDUCACION; 'maestr¿a en educaci¿n en salud' -> CIENCIAS DE LA SALUD
+2026-11-27 11:21:47 [DEBUG]   SNIES 104313: 'licenciatura en lengua castellana' -> INSTITUTO DE IDIOMAS; 'licenciatura en literatura y lengua castellana' -> HUMANIDADES, ARTES Y CIENCIAS SOCIALES
+2026-11-27 11:21:47 [DEBUG]   SNIES 108298: 'maestria en manejo y sostenibilidad ambiental' -> INGENIERIAS; 'maestria en sostenibilidad ambiental' -> CIENCIAS BASICAS
+2026-11-27 11:21:47 [DEBUG]   SNIES 118889: 'especializacion en enfermeria materno perinatal' -> CIENCIAS DE LA SALUD; 'tecnologia en produccion de contenidos graficos digitales' -> ESCUELA DE ARQUITECTURA, URBANISMO Y DISEÑO
+2026-11-27 11:21:47 [INFO] Division por SNIES verificada en 32,409 SNIES: un mismo nombre tiene una sola division en todos los archivos
+2026-11-27 11:21:47 [INFO] Nombres equivalentes por orden de palabras verificados: 547 grupos con una sola division
+2026-11-27 11:21:52 [DEBUG]   Copia de seguridad: C:\Users\David\Desktop\CLASIFICAR-DIVISIONES-UNINORTE-SNIES\Retroalimentacion\retroalimentacion_2026-11-27_11-21-52.json.bak
+2026-11-27 11:21:54 [INFO] Retroalimentacion guardada: 32,230 entradas totales (+10 nuevas)
+2026-11-27 11:21:54 [INFO]   Procedencia: HISTORICO 19,048, OVERRIDE 12,824, PROGRAMAS_UN 358
+2026-11-27 11:21:54 [INFO]   183 programa(s) de Programas.xlsx clasificados solo por votacion (sin SNIES verificado) no se guardan: se reevaluan en cada ejecucion hasta que un override los fije
+
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  Archivo                                           Registros      UN  PROGR.  OVERR.   SNIES   NUEVO  REGIS.  N.NOMB  REVISAR  Tiempo
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  Programas.xlsx                                       32,285    1.1%    0.0%   39.3%   59.0%    0.6%    0.0%    0.0%        3  197.2s
+  Consolidado.parquet                               3,090,345    0.8%   98.3%    0.4%    0.0%    0.0%    0.5%    0.0%        0  106.9s
+  Estudiantes inscritos.parquet                       609,202    0.9%   98.3%    0.3%    0.0%    0.0%    0.5%    0.0%        0   18.7s
+  Estudiantes admitidos.parquet                       579,363    0.8%   98.4%    0.3%    0.0%    0.0%    0.5%    0.0%        0   17.3s
+  Estudiantes matriculados.parquet                    846,018    0.8%   98.4%    0.4%    0.0%    0.0%    0.5%    0.0%        0   23.6s
+  Estudiantes matriculados en primer curso.parquet    549,909    0.8%   98.4%    0.3%    0.0%    0.0%    0.5%    0.0%        0   14.8s
+  Estudiantes graduados.parquet                       505,853    0.9%   98.0%    0.5%    0.0%    0.0%    0.5%    0.0%        0   15.6s
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  Origen de la division (% de registros; prioridad: UN > PROGR. > OVERR. > votacion, salvo en los parquets los nombres antiguos del programa (con override propio, REGIS. o N.NOMB), que conservan su division):
+    UN      fija por ProgramasUN
+    PROGR.  fija por la clasificacion final de Programas.xlsx para el mismo SNIES (solo parquets)
+    OVERR.  override por nombre (NOMBRE_DIVISION_OVERRIDE; exacto, con caracteres danados o truncado equivalente)
+    SNIES   votacion con SNIES conocido (retroalimentacion.json)
+    NUEVO   votacion sin SNIES conocido: nombre parecido + NBC/CINE (programas nuevos)
+    REGIS.  nombre ya registrado en la retroalimentacion: conserva su division (solo parquets)
+    N.NOMB  nombre nuevo de un SNIES registrado (programa renombrado): votacion sin la Capa 1
+  REVISAR = registros con REQUIERE_REVISION=VERDADERO
+2026-11-27 11:21:54 [INFO] Listas de revision (7 archivo(s), 3 programas por revisar) en: C:\Users\David\Desktop\CLASIFICAR-DIVISIONES-UNINORTE-SNIES\Revision
+2026-11-27 11:21:54 [INFO]   Programas.xlsx:
+2026-11-27 11:21:54 [INFO]     SNIES 119943: ESPECIALIZACION EN COMPLIANCE -> ESCUELA DE NEGOCIOS (BAJA)
+2026-11-27 11:21:54 [INFO]     SNIES 119956: TECNICO PROFESIONAL EN PREPARACION FISICA DEPORTIVA -> CIENCIAS DE LA SALUD (BAJA)
+2026-11-27 11:21:54 [INFO]     SNIES 119955: TECNICO PROFESIONAL EN PREPARACION FISICA DEPORTIVA -> CIENCIAS DE LA SALUD (BAJA)
+2026-11-27 11:21:54 [INFO]   Para resolverlos: copie la columna OVERRIDE_SUGERIDO de la lista de revision en NOMBRE_DIVISION_OVERRIDE (diccionarios.py), ajuste la division si corresponde y vuelva a ejecutar.
+
+2026-11-27 11:21:54 [INFO] Archivos de salida en: C:\Users\David\Desktop\CLASIFICAR-DIVISIONES-UNINORTE-SNIES\Salidas
+2026-11-27 11:21:54 [INFO] Log de la ejecucion: C:\Users\David\Desktop\CLASIFICAR-DIVISIONES-UNINORTE-SNIES\Logs\pipeline_2026-11-27_11-14-24.log
+2026-11-27 11:21:54 [INFO] COMPLETADO en 7m30s: 7/7 archivos OK; sin cambios de division respecto a las salidas anteriores

@@ -8157,4 +8157,7 @@ NOMBRE_DIVISION_OVERRIDE = {
 
     # --- Gestión de recursos aeroespaciales → INGENIERIAS ---
     "tecnologia en gestion de recursos aeroespaciales": "INGENIERIAS",
+
+    "especializacion en compliance": "ESCUELA DE NEGOCIOS",
+    "tecnico profesional en preparacion fisica deportiva": "CIENCIAS DE LA SALUD",
 }
